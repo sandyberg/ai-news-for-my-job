@@ -187,7 +187,7 @@ function renderFeed(){
     <div class="sc ${c.score>=4?"hi":""}" title="Relevance ${c.score}/5${c.group?" (highest in group)":""}">${esc(c.score)}</div>
     <div class="src"><span class="dot" style="background:${col(c.topic)}"></span>${esc(TNAME[c.topic]||c.topic)} · ${esc(c.sources.join(", "))}${c.group?` · ${c.members.length} items`:""} · ${esc(fmt(c.published))}${c.group?"":`<a class="orig" href="${esc(safeUrl(one.url))}" target="_blank" rel="noopener">Original ↗</a>`}</div>
     <h3>${c.group?esc(c.label):`<button class="ttl" data-open="${esc(one.id)}">${esc(c.label)}</button>`}</h3>
-    <div><p class="sum">${esc(c.summary)}</p><p class="why"><b>So what:</b> ${esc(c.so_what)}</p>
+    <div><p class="sum">${esc(c.summary)}</p><p class="why"><b>Why it matters to you:</b> ${esc(c.so_what)}</p>
     ${c.group?`<ul class="mem">${c.members.map(m=>(m.short=shortTitle(m.title,c.members),m)).map(m=>`<li class="tap${votes[m.id]?.read?" isread":""}" data-card="${esc(m.id)}"><span class="ms" title="Relevance ${m.score}/5">${esc(m.score)}</span><button class="ttl" data-open="${esc(m.id)}" title="${esc(m.title)}">${esc(m.short)}</button><span class="small">${esc(fmt(m.published))}</span></li>`).join("")}</ul>`:""}</div>
     <div class="foot">${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
       <span class="vote"${db?"":" hidden"}><label class="rd"><input type="checkbox" data-read="${esc(ids)}"${rd?" checked":""}> ${c.group?"I've read all":"I've read this"}</label><button data-v="1" data-ids="${esc(ids)}" aria-pressed="${v===1}">Useful</button><button data-v="-1" data-ids="${esc(ids)}" aria-pressed="${v===-1}">Not for me</button></span></div>
@@ -223,7 +223,7 @@ async function openReader(id){
   $("rOrig").href=safeUrl(i.url);$("rReadWrap").hidden=!db;$("rRead").checked=!!votes[id]?.read;
   B.innerHTML=`<div class="src"><span class="dot" style="background:${col(i.topic)}"></span>${esc(TNAME[i.topic]||i.topic)} · ${esc(i.sourceName)} · ${esc(fmt(i.published))} · relevance ${esc(i.score)}/5</div>
     <h2 id="rTitle">${esc(i.title)}</h2>
-    <div class="rsum"><p>${esc(i.summary)}</p><p class="why"><b>So what:</b> ${esc(i.so_what)}</p></div>
+    <div class="rsum"><p>${esc(i.summary)}</p><p class="why"><b>Why it matters to you:</b> ${esc(i.so_what)}</p></div>
     <div id="rArt"><p class="small">Loading article…</p></div>`;
   R.hidden=false;document.body.style.overflow="hidden";B.scrollTop=0;$("rClose").focus();
   const box=$("rArt");
