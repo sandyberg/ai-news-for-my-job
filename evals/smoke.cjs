@@ -22,8 +22,7 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     await p.screenshot({ path: `${shots}/${name}-top.png` });
     if (fs.existsSync(base + "/out/" + prof + "/data/audio")) {
       const br = p.locator("#brief"); await br.waitFor({ state: "visible", timeout: 5000 });
-      await p.click("#bPlay"); const lbl = await p.textContent("#bPlay"); await p.click("#bStop");
-      console.log(name, "briefing:", await p.textContent("#bMeta"), "| play ->", lbl.trim(), "| stop ->", (await p.textContent("#bPlay")).trim());
+      console.log(name, "briefing:", await p.textContent("#bMeta"), "|", (await p.textContent("#bNote")).slice(0, 60));
       await p.click("#brief summary"); await br.screenshot({ path: `${shots}/${name}-brief.png` }); await p.click("#brief summary");
     }
     const g = p.locator(".item:has(.mem)").first(); await g.scrollIntoViewIfNeeded(); await g.screenshot({ path: `${shots}/${name}-group.png` });

@@ -50,8 +50,7 @@ scripts/install-daily.sh            # optional: run every profile with "daily": 
 
 **Audio briefing (optional):** add `"audio": { "kokoroVoice": "af_heart" }` to your `profile.json` and each refresh
 also writes a 3-5 minute spoken briefing of the day's top stories. On macOS an .m4a is saved to iCloud Drive › AI News
-for My Job, which plays with the screen locked; the page also gets a Listen button that reads the script with your
-device's own voice. For a natural-sounding file, run `scripts/setup-voice.sh` once: it installs
+for My Job, which plays with the screen locked; the page shows the script with links to each story. For a natural-sounding file, run `scripts/setup-voice.sh` once: it installs
 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open-weight voice model that runs locally (~350 MB, needs
 `uv`). Without it, the macOS `say` voice is used. Other Kokoro voices: af_bella, am_michael, bm_george and more.
 
