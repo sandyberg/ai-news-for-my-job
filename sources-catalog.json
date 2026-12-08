@@ -1,0 +1,564 @@
+{
+ "_note": "Verified sources (scripts/check-sources.mjs, 2026-12-08). roles: which profiles they suit; 'all' = general AI news. /ai-news-setup picks from here and verifies anything new before adding it.",
+ "sources": [
+  {
+   "id": "arxiv-evals",
+   "name": "arXiv: LLM evaluation",
+   "kind": "arxiv",
+   "query": "(abs:\"LLM evaluation\" OR abs:\"LLM-as-a-judge\" OR abs:\"evaluation benchmark\" OR abs:\"agent evaluation\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG)",
+   "max": 40,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "arxiv-se-testing",
+   "name": "arXiv: AI for software testing",
+   "kind": "arxiv",
+   "query": "cat:cs.SE AND (abs:\"large language model\" OR abs:LLM OR abs:agent) AND (abs:testing OR abs:\"test generation\" OR abs:\"test case\")",
+   "max": 30,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-promptfoo",
+   "name": "promptfoo releases",
+   "kind": "atom",
+   "url": "https://github.com/promptfoo/promptfoo/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-deepeval",
+   "name": "DeepEval releases",
+   "kind": "atom",
+   "url": "https://github.com/confident-ai/deepeval/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-inspect",
+   "name": "Inspect AI releases",
+   "kind": "atom",
+   "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-ragas",
+   "name": "Ragas releases",
+   "kind": "atom",
+   "url": "https://github.com/explodinggradients/ragas/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-phoenix",
+   "name": "Arize Phoenix releases",
+   "kind": "atom",
+   "url": "https://github.com/Arize-ai/phoenix/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-langfuse",
+   "name": "Langfuse releases",
+   "kind": "atom",
+   "url": "https://github.com/langfuse/langfuse/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-playwright",
+   "name": "Playwright releases",
+   "kind": "atom",
+   "url": "https://github.com/microsoft/playwright/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-playwright-mcp",
+   "name": "Playwright MCP releases",
+   "kind": "atom",
+   "url": "https://github.com/microsoft/playwright-mcp/releases.atom",
+   "max": 5,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "gh-claude-code",
+   "name": "Claude Code releases",
+   "kind": "atom",
+   "url": "https://github.com/anthropics/claude-code/releases.atom",
+   "max": 5,
+   "roles": [
+    "em",
+    "engineer",
+    "qa"
+   ]
+  },
+  {
+   "id": "simonw",
+   "name": "Simon Willison",
+   "kind": "atom",
+   "url": "https://simonwillison.net/atom/everything/",
+   "max": 40,
+   "roles": [
+    "all"
+   ]
+  },
+  {
+   "id": "hamel",
+   "name": "Hamel Husain",
+   "kind": "atom",
+   "url": "https://hamel.dev/index.xml",
+   "max": 10,
+   "roles": [
+    "qa",
+    "engineer"
+   ]
+  },
+  {
+   "id": "eugeneyan",
+   "name": "Eugene Yan",
+   "kind": "atom",
+   "url": "https://eugeneyan.com/rss/",
+   "max": 10,
+   "roles": [
+    "qa",
+    "engineer"
+   ]
+  },
+  {
+   "id": "hf-blog",
+   "name": "Hugging Face blog",
+   "kind": "atom",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "max": 25,
+   "roles": [
+    "all",
+    "engineer",
+    "qa"
+   ]
+  },
+  {
+   "id": "openai-news",
+   "name": "OpenAI news",
+   "kind": "atom",
+   "url": "https://openai.com/news/rss.xml",
+   "max": 25,
+   "roles": [
+    "all"
+   ]
+  },
+  {
+   "id": "google-ai",
+   "name": "Google AI blog",
+   "kind": "atom",
+   "url": "https://blog.google/technology/ai/rss/",
+   "max": 20,
+   "roles": [
+    "all"
+   ]
+  },
+  {
+   "id": "latent-space",
+   "name": "Latent Space",
+   "kind": "atom",
+   "url": "https://www.latent.space/feed",
+   "max": 10,
+   "roles": [
+    "all"
+   ]
+  },
+  {
+   "id": "hn-evals",
+   "name": "Hacker News: evals",
+   "kind": "hn",
+   "query": "evals",
+   "minPoints": 20,
+   "max": 15,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "hn-llm-testing",
+   "name": "Hacker News: LLM testing",
+   "kind": "hn",
+   "query": "LLM testing",
+   "minPoints": 15,
+   "max": 15,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "hn-benchmark",
+   "name": "Hacker News: benchmarks",
+   "kind": "hn",
+   "query": "benchmark LLM",
+   "minPoints": 40,
+   "max": 15,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "hn-ai-agents-qa",
+   "name": "Hacker News: AI QA agents",
+   "kind": "hn",
+   "query": "AI QA agent",
+   "minPoints": 10,
+   "max": 10,
+   "roles": [
+    "qa"
+   ]
+  },
+  {
+   "id": "mollick",
+   "name": "One Useful Thing (Ethan Mollick)",
+   "kind": "atom",
+   "url": "https://www.oneusefulthing.org/feed",
+   "max": 10,
+   "roles": [
+    "all",
+    "pm",
+    "em"
+   ]
+  },
+  {
+   "id": "importai",
+   "name": "Import AI",
+   "kind": "atom",
+   "url": "https://importai.substack.com/feed",
+   "max": 10,
+   "roles": [
+    "all"
+   ]
+  },
+  {
+   "id": "lenny",
+   "name": "Lenny's Newsletter",
+   "kind": "atom",
+   "url": "https://www.lennysnewsletter.com/feed",
+   "max": 15,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "stratechery",
+   "name": "Stratechery",
+   "kind": "atom",
+   "url": "https://stratechery.com/feed/",
+   "max": 10,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "aakash",
+   "name": "Product Growth (Aakash Gupta)",
+   "kind": "atom",
+   "url": "https://www.news.aakashg.com/feed",
+   "max": 10,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "svpg",
+   "name": "SVPG (Marty Cagan)",
+   "kind": "atom",
+   "url": "https://www.svpg.com/feed/",
+   "max": 10,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "intercom",
+   "name": "Intercom blog",
+   "kind": "atom",
+   "url": "https://www.intercom.com/blog/feed",
+   "max": 15,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "pragmatic",
+   "name": "The Pragmatic Engineer",
+   "kind": "atom",
+   "url": "https://newsletter.pragmaticengineer.com/feed",
+   "max": 15,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "leaddev",
+   "name": "LeadDev",
+   "kind": "atom",
+   "url": "https://leaddev.com/rss.xml",
+   "max": 20,
+   "roles": [
+    "em"
+   ]
+  },
+  {
+   "id": "lethain",
+   "name": "Irrational Exuberance (Will Larson)",
+   "kind": "atom",
+   "url": "https://lethain.com/feeds.xml",
+   "max": 10,
+   "roles": [
+    "em"
+   ]
+  },
+  {
+   "id": "charity",
+   "name": "Charity Majors",
+   "kind": "atom",
+   "url": "https://charity.wtf/feed/",
+   "max": 10,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "fowler",
+   "name": "Martin Fowler",
+   "kind": "atom",
+   "url": "https://martinfowler.com/feed.atom",
+   "max": 15,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "github-blog",
+   "name": "GitHub blog",
+   "kind": "atom",
+   "url": "https://github.blog/feed/",
+   "max": 20,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "github-changelog",
+   "name": "GitHub changelog",
+   "kind": "atom",
+   "url": "https://github.blog/changelog/feed/",
+   "max": 30,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "so-blog",
+   "name": "Stack Overflow blog",
+   "kind": "atom",
+   "url": "https://stackoverflow.blog/feed/",
+   "max": 15,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "infoq-ai",
+   "name": "InfoQ AI/ML",
+   "kind": "atom",
+   "url": "https://feed.infoq.com/ai-ml-data-eng/",
+   "max": 20,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-codex",
+   "name": "OpenAI Codex releases",
+   "kind": "atom",
+   "url": "https://github.com/openai/codex/releases.atom",
+   "max": 5,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "hn-ai-product",
+   "name": "Hacker News: AI product",
+   "kind": "hn",
+   "query": "AI product",
+   "minPoints": 30,
+   "max": 15,
+   "roles": [
+    "pm"
+   ]
+  },
+  {
+   "id": "hn-ai-coding",
+   "name": "Hacker News: AI coding",
+   "kind": "hn",
+   "query": "AI coding",
+   "minPoints": 40,
+   "max": 15,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "hn-claude-code",
+   "name": "Hacker News: Claude Code",
+   "kind": "hn",
+   "query": "Claude Code",
+   "minPoints": 40,
+   "max": 10,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "arxiv-hci-llm",
+   "name": "arXiv: people using LLM products",
+   "kind": "arxiv",
+   "query": "cat:cs.HC AND (abs:LLM OR abs:\"large language model\" OR abs:\"AI assistant\") AND (abs:users OR abs:\"user study\")",
+   "max": 20,
+   "roles": [
+    "pm",
+    "designer"
+   ]
+  },
+  {
+   "id": "arxiv-dev-productivity",
+   "name": "arXiv: AI and developer productivity",
+   "kind": "arxiv",
+   "query": "cat:cs.SE AND (abs:LLM OR abs:\"AI assistant\" OR abs:Copilot OR abs:agent) AND (abs:productivity OR abs:developers OR abs:\"field study\")",
+   "max": 20,
+   "roles": [
+    "em",
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-anthropic-sdk-py",
+   "name": "Anthropic Python SDK releases",
+   "kind": "atom",
+   "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
+   "max": 5,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-openai-sdk-py",
+   "name": "OpenAI Python SDK releases",
+   "kind": "atom",
+   "url": "https://github.com/openai/openai-python/releases.atom",
+   "max": 5,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-mcp-spec",
+   "name": "MCP spec releases",
+   "kind": "atom",
+   "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom",
+   "max": 5,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-ollama",
+   "name": "Ollama releases",
+   "kind": "atom",
+   "url": "https://github.com/ollama/ollama/releases.atom",
+   "max": 5,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "gh-vllm",
+   "name": "vLLM releases",
+   "kind": "atom",
+   "url": "https://github.com/vllm-project/vllm/releases.atom",
+   "max": 5,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "chip-huyen",
+   "name": "Chip Huyen",
+   "kind": "atom",
+   "url": "https://huyenchip.com/feed.xml",
+   "max": 10,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "hn-mcp",
+   "name": "Hacker News: MCP",
+   "kind": "hn",
+   "query": "MCP",
+   "minPoints": 40,
+   "max": 15,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "hn-agents",
+   "name": "Hacker News: LLM agents",
+   "kind": "hn",
+   "query": "agents",
+   "minPoints": 60,
+   "max": 15,
+   "roles": [
+    "engineer"
+   ]
+  },
+  {
+   "id": "arxiv-code-agents",
+   "name": "arXiv: coding agents",
+   "kind": "arxiv",
+   "query": "cat:cs.SE AND (abs:\"coding agent\" OR abs:\"code generation\" OR abs:\"SWE-bench\" OR abs:\"software engineering agent\")",
+   "max": 20,
+   "roles": [
+    "engineer"
+   ]
+  }
+ ]
+}

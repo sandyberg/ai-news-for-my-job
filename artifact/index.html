@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI News for My Job</title>
+<meta name="claude:search" content="A personal briefing page on AI testing, evals, models and QA tooling. It opens straight onto a filterable feed of triaged news items, with related items grouped into one card, a reader panel to read articles in the page, an ask box that answers questions from the collected items, and source health. Similar to a personalized news reader or reading list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: a calm reading desk; the feed is the page.
+IDEA: a triaged reading list, strongest first, checked off as you go.
+PICTURE: the feed itself; no chart or briefing above it (by request).
+COLOUR and TYPE: oxford blue header strip, white panels, magenta for the signal; Red Hat Display + Text.
+LAYOUT: slim header, then feed (main) and ask + topic mix + health (side).
+*/
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f5f8,#070f26);--panel:light-dark(#fff,#0f1a3a);--ink:light-dark(#0e1530,#e8ecf7);--mute:light-dark(#5a6380,#9aa5c4);
+ --line:light-dark(#e1e4ec,#1f2b52);--band:#0b1f4b;--bandInk:#f2f4fb;--sig:#e0115f;--sigSoft:light-dark(#fde7ef,#3a0f24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--band:#050b1f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--band:#050b1f}}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;margin:0;line-height:1.1}
+a{color:inherit}
+.band{padding:clamp(20px,3vw,36px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--band);color:var(--bandInk)}
+.top{padding:18px max(5vw,16px)}
+.hdr{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px}
+.hdr h1{font-size:24px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#aeb8d8}
+.meta b{color:#fff;font-weight:700}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,24px)}
+.card h2{font-size:22px;margin-bottom:12px}
+.chip{font:500 13px/1 "Red Hat Text",sans-serif;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:99px;padding:6px 10px;cursor:pointer;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip:hover,.chip:focus-visible{color:var(--ink);border-color:var(--sig)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.tab{font:500 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+input[type=search],textarea{font:16px "Red Hat Text",sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:100%}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.tools input{flex:1 1 220px}
+label.tg{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer;white-space:nowrap}
+.feed{display:grid;gap:12px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:42px minmax(0,1fr);gap:4px 14px}
+.item.flash{outline:3px solid var(--sig);outline-offset:2px}
+.item.tap{cursor:pointer;transition:border-color .15s,box-shadow .15s}.item.tap:hover{border-color:var(--sig);box-shadow:0 4px 18px rgb(0 0 0/.12)}
+.mem li.tap{cursor:pointer;border-radius:8px;padding-inline:6px;margin-inline:-6px}.mem li.tap:hover{background:var(--bg)}
+.item.tap .foot,.mem li .small{cursor:default}
+.sc{grid-row:span 3;font:700 22px "Red Hat Display",sans-serif;text-align:center;border-radius:10px;height:42px;line-height:42px;background:var(--bg);color:var(--mute)}
+.sc.hi{background:var(--sig);color:#fff}
+.item h3{font-size:18px;line-height:1.3}.item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.src{font-size:13px;color:var(--mute)}.src .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.sum{margin:6px 0 0}.why{margin:4px 0 0;color:var(--mute);font-size:15px}.why b{color:var(--ink);font-weight:500}
+.foot{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.tag{font-size:13px;color:var(--mute);background:var(--bg);border-radius:6px;padding:2px 8px}
+.vote{margin-left:auto;display:flex;gap:6px;align-items:center}
+.rd{display:flex;align-items:center;gap:6px;font-size:14px;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer}.rd input{width:18px;height:18px;accent-color:var(--sig)}
+.item.isread{opacity:.55}.item.isread .sc{background:var(--bg)!important;color:var(--mute)!important}
+.vote button{font:500 13px "Red Hat Text",sans-serif;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
+.vote button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.side{display:grid;gap:24px;position:sticky;top:16px}
+.ttl{all:unset;cursor:pointer;font:inherit;color:inherit}.ttl:hover{text-decoration:underline}.ttl:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
+.orig{font-size:13px;color:var(--mute);margin-left:6px;white-space:nowrap}
+.mem{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--line)}
+.mem li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mem li.isread{opacity:.5}.mem .ms{font:700 14px "Red Hat Display",sans-serif;color:var(--mute);text-align:center}
+.reader{position:fixed;inset:0;z-index:50}.rback{position:absolute;inset:0;background:rgb(3 8 25/.55)}
+.rpanel{position:absolute;top:0;right:0;bottom:0;width:min(780px,100%);background:var(--panel);display:flex;flex-direction:column;box-shadow:-20px 0 60px rgb(0 0 0/.3)}
+.rbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 16px;padding-top:max(12px,env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+.rbar .sp{flex:1}a.tab{display:inline-flex;align-items:center;text-decoration:none}
+.rbody{overflow-y:auto;padding:24px clamp(16px,4vw,44px) 80px;font-size:17px;line-height:1.7;overscroll-behavior:contain}
+.rbody h2{font-size:clamp(24px,3vw,32px);margin:6px 0 10px;text-wrap:balance}
+.rbody .rh{font:700 20px/1.3 "Red Hat Display",sans-serif;margin:1.6em 0 .5em}
+.rbody p{margin:0 0 1em}.rbody ul.rl{margin:0 0 1em;padding-left:1.2em}.rbody li{margin-bottom:.4em}
+.rbody blockquote{margin:0 0 1em;padding-left:16px;border-left:3px solid var(--sig);color:var(--mute)}
+.rbody pre{background:var(--bg);padding:12px;border-radius:8px;font-size:13px;line-height:1.5;margin:0 0 1em}
+.rsum{background:var(--bg);border-radius:12px;padding:14px 16px;margin:16px 0 28px;font-size:16px}
+.rsum p{margin:0 0 6px}.rnote{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:24px}
+.ans{margin-top:12px;white-space:pre-wrap;font-size:15px}.ans .chip{white-space:nowrap;vertical-align:1px;padding:3px 8px}
+.go{font:700 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:10px;background:var(--sig);color:#fff;cursor:pointer;margin-top:8px}
+.go:disabled{opacity:.5}
+.rows{display:grid;gap:8px;font-size:14px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.row .m{height:6px;border-radius:3px;background:var(--line);grid-column:1/-1}.row .m span{display:block;height:100%;border-radius:3px}
+.hl{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:6px}
+.hl li{display:flex;justify-content:space-between;gap:10px}.bad{color:var(--sig);font-weight:700}
+.empty{color:var(--mute);padding:24px;text-align:center}
+.small{font-size:13px;color:var(--mute)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr)}.sc{grid-row:auto;width:42px}.foot{grid-column:1}}
+@media(prefers-reduced-motion:no-preference){.item{transition:outline-color .3s}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap hdr">
+  <h1>AI News for My Job</h1>
+  <div class="meta"><span id="mCount">Loading…</span><span id="mUpdated"></span></div>
+</div></header>
+
+<section class="band"><div class="wrap grid">
+  <main>
+    <div class="bar" id="tabs" role="toolbar" aria-label="Topic"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Filter items: judge, playwright, benchmark…" aria-label="Filter items">
+      <label class="tg"><input type="checkbox" id="signal" checked> Signal only (score 3+)</label>
+      <label class="tg" id="showReadWrap" hidden><input type="checkbox" id="showRead"> Show what I've read</label>
+      <button class="tab" id="markAll" type="button" hidden>Mark all shown as read</button>
+    </div>
+    <div class="feed" id="feed"><div class="empty">Loading items…</div></div>
+  </main>
+  <aside class="side">
+    <div class="card" id="askCard"><h2>Ask about the news</h2>
+      <form id="askForm"><textarea id="askQ" rows="3" placeholder="What's new in LLM-as-judge practice? Which tool releases matter for me?" aria-label="Question"></textarea>
+      <button class="go" id="askGo" type="submit">Ask</button></form>
+      <div class="ans" id="ans" aria-live="polite"></div>
+      <p class="small" id="askNote">Answers come only from items on this page, with citations.</p>
+    </div>
+    <div class="card"><h2>Topic mix</h2><div class="rows" id="mix"></div></div>
+    <div class="card"><h2>Source health</h2><ul class="hl" id="health"><li class="small">No run recorded yet.</li></ul></div>
+  </aside>
+</div></section>
+
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <div class="rback" data-close></div>
+  <div class="rpanel">
+    <div class="rbar"><button class="tab" id="rClose" data-close type="button">Close</button><span class="sp"></span>
+      <label class="rd" id="rReadWrap" hidden><input type="checkbox" id="rRead"> I've read this</label>
+      <a class="tab" id="rOrig" target="_blank" rel="noopener">Original ↗</a></div>
+    <div class="rbody" id="rBody"></div>
+  </div>
+</div>
+<script>
+{
+// Topics, title and ask text come from data/profile.json (each person's profile); these are fallbacks.
+let TOPICS=[["evals","Evals"],["ai-testing","AI testing"],["tools","Tools"],["models","Models"],["research","Research"],["industry","Industry"]];
+let TNAME=Object.fromEntries(TOPICS),ASK_CONTEXT="a professional following AI news for their job";
+const PAL=["#e0115f","#ff9f1c","#b388ff","#6c8cff","#2ec4b6","#8d99ae","#f15bb5","#00bbf9"];
+const col=t=>PAL[Math.max(0,TOPICS.findIndex(x=>x[0]===t))%PAL.length];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u))?String(u):"#";
+const fmt=d=>{const t=Date.parse(d);return Number.isFinite(t)?new Date(t).toLocaleDateString(undefined,{month:"short",day:"numeric"}):""};
+let items=[],groups=[],votes={},topic="all",db=null,uid=null;
+
+// Cards: one per group (related items: same tool's releases, same story) or per ungrouped item.
+function cards(){
+  const byId=new Map(items.map(i=>[i.id,i])),inG=new Set(),out=[];
+  for(const g of groups){
+    const m=(g.ids||[]).map(x=>byId.get(x)).filter(Boolean).sort((a,b)=>b.score-a.score);
+    if(m.length<2)continue;m.forEach(i=>inG.add(i.id));
+    out.push({id:g.id,group:true,members:m,label:g.label,summary:g.summary,so_what:g.so_what,score:m[0].score,topic:m[0].topic,
+      published:m.map(i=>i.published||"").sort().pop(),sources:[...new Set(m.map(i=>i.sourceName))]});
+  }
+  for(const i of items)if(!inG.has(i.id))out.push({id:i.id,group:false,members:[i],label:i.title,summary:i.summary,so_what:i.so_what,score:i.score,topic:i.topic,published:i.published,sources:[i.sourceName]});
+  return out;
+}
+const isRead=c=>c.members.every(i=>votes[i.id]?.read);
+// In a group, drop the words every member title starts with ("Arize Phoenix ...") so rows show what differs.
+function shortTitle(t,members){
+  const w=members.map(m=>m.title.split(" "));let n=0;
+  while(w.every(x=>x.length>n+1&&x[n]===w[0][n]))n++;
+  return n?t.split(" ").slice(n).join(" "):t;
+}
+function filtered(){
+  const q=$("q").value.trim().toLowerCase(),sig=$("signal").checked,hideRead=!!db&&!$("showRead").checked;
+  const text=c=>[c.label,c.summary,c.so_what,...c.members.flatMap(i=>[i.title,i.summary,(i.tags||[]).join(" "),i.sourceName])].join(" ").toLowerCase();
+  return cards().filter(c=>(!hideRead||!isRead(c))&&(topic==="all"||c.members.some(i=>i.topic===topic))&&(!sig||c.score>=3)&&(!q||text(c).includes(q)))
+    .sort((a,b)=>b.score-a.score||Date.parse(b.published||0)-Date.parse(a.published||0));
+}
+function renderTabs(){
+  const cs=cards().filter(c=>!isRead(c)),n=t=>cs.filter(c=>t==="all"||c.members.some(i=>i.topic===t)).length;
+  $("tabs").innerHTML=[["all","All"],...TOPICS].map(([k,l])=>`<button class="tab" data-t="${k}" aria-pressed="${k===topic}">${l} <span class="small">${n(k)}</span></button>`).join("");
+}
+function renderFeed(){
+  const list=filtered();
+  $("markAll").hidden=!db||!list.some(c=>!isRead(c));$("showReadWrap").hidden=!db;
+  $("feed").innerHTML=list.length?list.map(c=>{
+    const ids=c.members.map(i=>i.id).join(","),rd=isRead(c),v=votes[c.members[0].id]?.vote;
+    const tags=[...new Set(c.members.flatMap(i=>i.tags||[]))].slice(0,c.group?4:4);
+    const one=c.members[0];
+    return `
+  <article class="item${rd?" isread":""}${c.group?"":" tap"}" id="c-${esc(c.id)}"${c.group?"":` data-card="${esc(one.id)}"`}>
+    <div class="sc ${c.score>=4?"hi":""}" title="Relevance ${c.score}/5${c.group?" (highest in group)":""}">${esc(c.score)}</div>
+    <div class="src"><span class="dot" style="background:${col(c.topic)}"></span>${esc(TNAME[c.topic]||c.topic)} · ${esc(c.sources.join(", "))}${c.group?` · ${c.members.length} items`:""} · ${esc(fmt(c.published))}${c.group?"":`<a class="orig" href="${esc(safeUrl(one.url))}" target="_blank" rel="noopener">Original ↗</a>`}</div>
+    <h3>${c.group?esc(c.label):`<button class="ttl" data-open="${esc(one.id)}">${esc(c.label)}</button>`}</h3>
+    <div><p class="sum">${esc(c.summary)}</p><p class="why"><b>So what:</b> ${esc(c.so_what)}</p>
+    ${c.group?`<ul class="mem">${c.members.map(m=>(m.short=shortTitle(m.title,c.members),m)).map(m=>`<li class="tap${votes[m.id]?.read?" isread":""}" data-card="${esc(m.id)}"><span class="ms" title="Relevance ${m.score}/5">${esc(m.score)}</span><button class="ttl" data-open="${esc(m.id)}" title="${esc(m.title)}">${esc(m.short)}</button><span class="small">${esc(fmt(m.published))}</span></li>`).join("")}</ul>`:""}</div>
+    <div class="foot">${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
+      <span class="vote"${db?"":" hidden"}><label class="rd"><input type="checkbox" data-read="${esc(ids)}"${rd?" checked":""}> ${c.group?"I've read all":"I've read this"}</label><button data-v="1" data-ids="${esc(ids)}" aria-pressed="${v===1}">Useful</button><button data-v="-1" data-ids="${esc(ids)}" aria-pressed="${v===-1}">Not for me</button></span></div>
+  </article>`}).join(""):`<div class="empty">${!items.length?"No items yet. Run the refresh to fill the page.":db&&!$("showRead").checked&&items.some(i=>votes[i.id]?.read)?"All caught up here. Tick Show what I've read to see them again.":"Nothing matches. Try another topic or turn off Signal only."}</div>`;
+}
+function renderMix(){
+  const max=Math.max(1,...TOPICS.map(([k])=>items.filter(i=>i.topic===k).length));
+  $("mix").innerHTML=TOPICS.map(([k,l])=>{const all=items.filter(i=>i.topic===k),hi=all.filter(i=>i.score>=3).length;
+    return `<div class="row"><span>${l}</span><span class="small">${hi} signal / ${all.length}</span><div class="m"><span style="width:${all.length/max*100}%;background:${col(k)}"></span></div></div>`}).join("");
+}
+function renderHealth(h){
+  if(!h?.sources)return;
+  // Only failing sources are listed; working ones are summed up in one line.
+  const bad=h.sources.filter(s=>!s.ok).sort((a,b)=>a.name.localeCompare(b.name)),n=h.sources.length;
+  $("health").innerHTML=`<li class="small">${n-bad.length} of ${n} sources working${bad.length?"":". No failures."}</li>`+
+    bad.map(s=>`<li><span>${esc(s.name)}</span><span class="bad" title="${esc(s.error)}">failing</span></li>`).join("");
+}
+function renderCounts(){
+  const un=cards().filter(c=>!isRead(c));
+  $("mCount").innerHTML=`<b>${un.filter(c=>c.score>=3).length}</b> unread signal · <b>${un.length}</b> unread cards · ${items.length} items`;
+}
+function renderAll(){
+  renderCounts();renderTabs();renderFeed();renderMix();
+}
+// Reader: article text extracted by the pipeline, shipped as data/articles/<date>.json, rendered as plain text.
+const artCache={};
+const loadArticle=id=>artCache[id]||(artCache[id]=getJson(`data/articles/${encodeURIComponent(id)}.json`));
+let readerId=null,lastFocus=null;
+async function openReader(id){
+  const i=items.find(x=>x.id===id);if(!i)return;
+  readerId=id;lastFocus=document.activeElement;
+  const R=$("reader"),B=$("rBody");
+  $("rOrig").href=safeUrl(i.url);$("rReadWrap").hidden=!db;$("rRead").checked=!!votes[id]?.read;
+  B.innerHTML=`<div class="src"><span class="dot" style="background:${col(i.topic)}"></span>${esc(TNAME[i.topic]||i.topic)} · ${esc(i.sourceName)} · ${esc(fmt(i.published))} · relevance ${esc(i.score)}/5</div>
+    <h2 id="rTitle">${esc(i.title)}</h2>
+    <div class="rsum"><p>${esc(i.summary)}</p><p class="why"><b>So what:</b> ${esc(i.so_what)}</p></div>
+    <div id="rArt"><p class="small">Loading article…</p></div>`;
+  R.hidden=false;document.body.style.overflow="hidden";B.scrollTop=0;$("rClose").focus();
+  const box=$("rArt");
+  if(!i.article){box.innerHTML=`<p class="small">In-page text is kept for signal items (score 3+) only. Use Original ↗ to read this one at the source.</p>`;return}
+  const a=await loadArticle(id);if(readerId!==id)return;
+  if(!a?.ok){box.innerHTML=`<p class="small">This article's text isn't available yet. Use Original ↗ to read it at the source.</p>`;return}
+  let html="",list=false;
+  for(const b of a.blocks||[]){
+    if(b.t==="li"){if(!list){html+=`<ul class="rl">`;list=true}html+=`<li>${esc(b.x)}</li>`;continue}
+    if(list){html+="</ul>";list=false}
+    html+=b.t==="h"?`<div class="rh">${esc(b.x)}</div>`:b.t==="pre"?`<pre><code>${esc(b.x)}</code></pre>`:b.t==="q"?`<blockquote>${esc(b.x)}</blockquote>`:`<p>${esc(b.x)}</p>`;
+  }
+  if(list)html+="</ul>";
+  html+=`<p class="rnote">${a.fullPaper?"Full paper text from arXiv's HTML version. ":""}Opening of the article, extracted from the source for personal reading${a.byline?`; by ${esc(a.byline)}`:""}. Images, tables and links are left out${a.truncated?". It stops after about 2,000 words: the rest is at the original":""}.</p>`;
+  box.innerHTML=html;
+}
+function closeReader(){if($("reader").hidden)return;$("reader").hidden=true;document.body.style.overflow="";readerId=null;lastFocus?.focus?.()}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeReader()});
+$("rRead").addEventListener("change",e=>{if(readerId)save([readerId],{read:e.target.checked})});
+document.addEventListener("click",e=>{
+  if(e.target.closest("[data-close]")){closeReader();return}
+  const o=e.target.closest("[data-open]");if(o){e.preventDefault();openReader(o.dataset.open);return}
+  // Whole card (or group row) opens the reader, except its controls, links, and when selecting text.
+  const card=e.target.closest("[data-card]");
+  if(card&&!e.target.closest("a,button,label,input,.vote")&&!String(getSelection()).trim()){openReader(card.dataset.card);return}
+  const t=e.target.closest(".tab[data-t]");if(t){topic=t.dataset.t;renderTabs();renderFeed();return}
+  const v=e.target.closest(".vote button");if(v){const ids=v.dataset.ids.split(","),c=votes[ids[0]]?.vote;save(ids,{vote:c===+v.dataset.v?0:+v.dataset.v});return}
+  if(e.target.id==="markAll")markAll();
+});
+document.addEventListener("change",e=>{const r=e.target.closest("[data-read]");if(r)save(r.dataset.read.split(","),{read:r.checked})});
+$("showRead").addEventListener("change",renderFeed);
+$("q").addEventListener("input",renderFeed);$("signal").addEventListener("change",renderFeed);
+
+// One private doc per item the viewer has touched: {vote, read}. Deleted when both are cleared.
+function rerender(){renderCounts();renderTabs();renderFeed()}
+async function save(ids,patch){
+  if(!db||!uid)return;
+  const prev={};for(const id of ids){prev[id]=votes[id];votes={...votes,[id]:{vote:votes[id]?.vote||0,read:!!votes[id]?.read,...patch}}}
+  rerender();
+  for(const id of ids){
+    const next=votes[id],it=items.find(i=>i.id===id);
+    try{const ref=db.collection("data/users/"+uid).doc(id);
+      if(next.vote||next.read)await ref.set({vote:next.vote,read:next.read,at:new Date().toISOString(),title:it?.title||"",score:it?.score??null});
+      else await ref.delete();}
+    catch(err){votes={...votes,[id]:prev[id]};rerender()}
+  }
+}
+let armed=null;
+async function markAll(){
+  const btn=$("markAll"),ids=filtered().flatMap(c=>c.members).filter(i=>!votes[i.id]?.read).map(i=>i.id);
+  if(!ids.length)return;
+  if(armed!==ids.length){armed=ids.length;btn.textContent=`Mark ${ids.length} as read? Click again`;setTimeout(()=>{armed=null;btn.textContent="Mark all shown as read"},4000);return}
+  armed=null;btn.disabled=true;await save(ids,{read:true});btn.disabled=false;btn.textContent="Mark all shown as read";
+}
+// Retrieval for the ask box: keyword scoring over the loaded items (title weighted, small boost for relevance).
+function search(query,k=8){
+  const terms=String(query).toLowerCase().split(/[^a-z0-9.+-]+/).filter(w=>w.length>2);
+  return items.map(i=>{const tl=i.title.toLowerCase(),body=[i.summary,i.so_what,(i.tags||[]).join(" "),i.topic].join(" ").toLowerCase();
+    let s=0;for(const w of terms){if(tl.includes(w))s+=3;if(body.includes(w))s+=1}
+    return [s?s+i.score*.3:0,i]}).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,k)
+    .map(([,i])=>({id:i.id,title:i.title,source:i.sourceName,date:fmt(i.published),topic:i.topic,score:i.score,summary:i.summary,so_what:i.so_what}));
+}
+function renderAnswer(text){
+  const byId=Object.fromEntries(items.map(i=>[i.id,i])),box=$("ans");box.textContent="";
+  for(const part of String(text).split(/(\[[0-9a-f]{16}\])/)){
+    const m=part.match(/^\[([0-9a-f]{16})\]$/);
+    if(m&&byId[m[1]]){const b=document.createElement("button");b.className="chip";b.dataset.open=m[1];b.title=byId[m[1]].title;b.textContent=byId[m[1]].title.slice(0,32)+"…";box.append(b)}
+    else box.append(document.createTextNode(part));
+  }
+}
+let askCtl=null;
+(async()=>{
+  const sample=await claude.use("sample");
+  if(!sample){$("askCard").hidden=true;return}
+  $("askForm").addEventListener("submit",async e=>{
+    e.preventDefault();const q=$("askQ").value.trim();if(!q||!items.length)return;
+    askCtl?.abort();askCtl=new AbortController();$("askGo").disabled=true;$("ans").textContent="Thinking…";
+    const prompt=`You answer questions for ${ASK_CONTEXT}, using ONLY items from their personal AI news feed.
+Call search_items (more than once with different wording if useful) to find relevant items. Answer in at most 150 words of plain text, no markdown.
+Cite every claim with the item id in square brackets, like [0123456789abcdef]. If the items don't cover the question, say so plainly and suggest what to look for. Never invent facts beyond the items.
+Today is ${new Date().toLocaleDateString()}.
+
+Question: ${q}`;
+    try{
+      const r=await sample(prompt,{signal:askCtl.signal,cache:false,onText:({text})=>renderAnswer(text),
+        tools:[{name:"search_items",description:"Keyword search over the feed's items. Returns up to 8 items with id, title, source, date, topic, relevance score, summary and so_what.",
+          inputSchema:{type:"object",properties:{query:{type:"string",description:"keywords"}},required:["query"]},execute:({query})=>search(query)}]});
+      renderAnswer(r.text);
+    }catch(err){if(err?.code==="not_granted")$("askCard").hidden=true;else $("ans").textContent=err?.code==="rate_limited"?"Too many questions just now; try again in a minute.":"Couldn't answer: "+(err?.message||"error");}
+    finally{$("askGo").disabled=false}
+  });
+})();
+
+// Data ships as files beside the page (rebuilt by the refresh); the db holds only each viewer's votes.
+const getJson=p=>fetch(p,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
+(async()=>{
+  const [ix,hl,pf]=await Promise.all([getJson("data/index.json"),getJson("data/health.json"),getJson("data/profile.json")]);
+  if(pf){
+    if(Array.isArray(pf.topics)&&pf.topics.length){TOPICS=pf.topics.map(t=>[String(t.id),String(t.label)]);TNAME=Object.fromEntries(TOPICS)}
+    if(pf.title){document.title=String(pf.title);document.querySelector(".hdr h1").textContent=String(pf.title)}
+    if(pf.ask?.context)ASK_CONTEXT=String(pf.ask.context);
+    if(pf.ask?.placeholder)$("askQ").placeholder=String(pf.ask.placeholder);
+    if(pf.filterPlaceholder)$("q").placeholder=String(pf.filterPlaceholder);
+  }
+  const days=(await Promise.all((ix?.days||[]).map(d=>getJson(`data/days/${encodeURIComponent(d)}.json`)))).filter(Boolean);
+  items=days.flatMap(d=>d.items||[]).filter(i=>i&&i.id&&i.title);groups=days.flatMap(d=>d.groups||[]);
+  renderAll();
+  if(hl){renderHealth(hl);$("mUpdated").innerHTML=`Updated <b>${esc(fmt(hl.runAt||hl.date))}</b>`}else $("mUpdated").textContent="No run yet";
+})();
+(async()=>{
+  db=await claude.use("db");if(!db)return;
+  try{const user=await claude.use("user");uid=user?await user.id():null}catch{uid=null}
+  if(!uid){db=null;return}
+  renderFeed();
+  db.collection("data/users/"+uid).onSnapshot(s=>{votes=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));rerender();if(readerId)$("rRead").checked=!!votes[readerId]?.read},()=>{});
+})();
+}
+</script>
+</body>
+</html>

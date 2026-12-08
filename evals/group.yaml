@@ -1,0 +1,16 @@
+# AI News for My Job evals: the "group" prompt. Run: npm run eval
+# Uses the pipeline's own prompt and Claude call (scripts/llm.mjs) on your Claude Code login: no API key.
+description: AI News for My Job - group
+prompts:
+  - id: passthrough
+    raw: "{{items}}"
+providers:
+  - id: file://provider.mjs
+    label: group
+    config: { task: group }
+defaultTest:
+  options:
+    provider:
+      id: file://provider.mjs
+      config: { task: raw }
+tests: file://group-tests.json

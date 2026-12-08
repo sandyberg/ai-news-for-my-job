@@ -1,0 +1,104 @@
+{
+  "lookbackDays": 14,
+  "sources": [
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "kind": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "max": 40
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face blog",
+      "kind": "atom",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "max": 25
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI news",
+      "kind": "atom",
+      "url": "https://openai.com/news/rss.xml",
+      "max": 25
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI blog",
+      "kind": "atom",
+      "url": "https://blog.google/technology/ai/rss/",
+      "max": 20
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "kind": "atom",
+      "url": "https://www.latent.space/feed",
+      "max": 10
+    },
+    {
+      "id": "mollick",
+      "name": "One Useful Thing (Ethan Mollick)",
+      "kind": "atom",
+      "url": "https://www.oneusefulthing.org/feed",
+      "max": 10
+    },
+    {
+      "id": "importai",
+      "name": "Import AI",
+      "kind": "atom",
+      "url": "https://importai.substack.com/feed",
+      "max": 10
+    },
+    {
+      "id": "lenny",
+      "name": "Lenny's Newsletter",
+      "kind": "atom",
+      "url": "https://www.lennysnewsletter.com/feed",
+      "max": 15
+    },
+    {
+      "id": "stratechery",
+      "name": "Stratechery",
+      "kind": "atom",
+      "url": "https://stratechery.com/feed/",
+      "max": 10
+    },
+    {
+      "id": "aakash",
+      "name": "Product Growth (Aakash Gupta)",
+      "kind": "atom",
+      "url": "https://www.news.aakashg.com/feed",
+      "max": 10
+    },
+    {
+      "id": "svpg",
+      "name": "SVPG (Marty Cagan)",
+      "kind": "atom",
+      "url": "https://www.svpg.com/feed/",
+      "max": 10
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom blog",
+      "kind": "atom",
+      "url": "https://www.intercom.com/blog/feed",
+      "max": 15
+    },
+    {
+      "id": "hn-ai-product",
+      "name": "Hacker News: AI product",
+      "kind": "hn",
+      "query": "AI product",
+      "minPoints": 30,
+      "max": 15
+    },
+    {
+      "id": "arxiv-hci-llm",
+      "name": "arXiv: people using LLM products",
+      "kind": "arxiv",
+      "query": "cat:cs.HC AND (abs:LLM OR abs:\"large language model\" OR abs:\"AI assistant\") AND (abs:users OR abs:\"user study\")",
+      "max": 20
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "sample-em",
+  "title": "AI News for an EM (sample)",
+  "role": "Engineering manager of a product team adopting AI coding tools (sample persona)",
+  "topics": [
+    {
+      "id": "productivity",
+      "label": "Productivity evidence",
+      "desc": "measured effects of AI tools on developer productivity, quality and delivery"
+    },
+    {
+      "id": "tools",
+      "label": "Coding tools",
+      "desc": "AI coding tool releases and changes: Claude Code, Copilot, Codex, IDE agents"
+    },
+    {
+      "id": "practices",
+      "label": "Team practices",
+      "desc": "code review, testing, CI, security and governance when using AI tools"
+    },
+    {
+      "id": "people",
+      "label": "Hiring & growth",
+      "desc": "hiring, onboarding, junior engineers, career ladders, team shape"
+    },
+    {
+      "id": "leadership",
+      "label": "Leadership",
+      "desc": "managing and leading teams and orgs through the AI shift"
+    },
+    {
+      "id": "models",
+      "label": "Models & industry",
+      "desc": "model and platform releases, and everything else"
+    }
+  ],
+  "ask": {
+    "context": "an engineering manager whose team is adopting AI coding tools",
+    "placeholder": "Is there real evidence AI tools speed teams up? What changed in code review?"
+  },
+  "filterPlaceholder": "Filter items: copilot, code review, hiring…",
+  "artifact": {
+    "slug": "449d18ce-5925-4391-8f0a-2d733fd5fc0a",
+    "url": "https://claude.ai/artifact/9URBrQ41mBtt7tSg2vNb4V"
+  },
+  "daily": false
+}

@@ -1,0 +1,17 @@
+{
+  "_note": "DRAFT labels written by Claude from profile.md on 2026-12-08. Mitch: confirm or change each band; these become the source of truth for score calibration.",
+  "items": [
+    { "id": "94e1925493f4c6d4", "score": [0, 1], "why": "vendor customer story, consumer feature" },
+    { "id": "574d73863e278ecf", "score": [0, 1], "why": "partnership/business news" },
+    { "id": "03550008ec89dea9", "score": [0, 1], "why": "keyword false positive (Nix evaluation, not evals)" },
+    { "id": "b938814677980c7a", "score": [0, 1], "why": "release with no notes" },
+    { "id": "a5034772d4c5fba9", "score": [0, 2], "why": "Playwright bug-fix-only patch", "topic": ["tools", "ai-testing"] },
+    { "id": "7f54199f24ceec73", "score": [0, 2], "why": "embeddings model, no testing angle" },
+    { "id": "dbb2285f26a4166a", "score": [1, 3], "why": "general model release", "topic": ["models"] },
+    { "id": "962ad361bdad987e", "score": [2, 4], "why": "promptfoo minor release: a tool the reader uses", "topic": ["tools"] },
+    { "id": "5e3cffba6b3a1333", "score": [3, 5], "why": "eval of silent instruction override", "topic": ["evals", "research"] },
+    { "id": "f9f78bf750281d1a", "score": [3, 5], "why": "AI agents that test apps", "topic": ["ai-testing"] },
+    { "id": "6dc77eb72e9a12dc", "score": [4, 5], "why": "rubric robustness: core LLM-as-judge practice", "topic": ["evals", "research"] },
+    { "id": "8ea3e4e1728bc7c3", "score": [4, 5], "why": "coding agents as fuzzers: AI testing software", "topic": ["ai-testing", "research"] }
+  ]
+}

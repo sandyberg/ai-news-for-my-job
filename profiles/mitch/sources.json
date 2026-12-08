@@ -1,0 +1,33 @@
+{
+  "lookbackDays": 14,
+  "sources": [
+    { "id": "arxiv-evals", "name": "arXiv: LLM evaluation", "kind": "arxiv", "group": "research",
+      "query": "(abs:\"LLM evaluation\" OR abs:\"LLM-as-a-judge\" OR abs:\"evaluation benchmark\" OR abs:\"agent evaluation\") AND (cat:cs.CL OR cat:cs.AI OR cat:cs.LG)", "max": 40 },
+    { "id": "arxiv-se-testing", "name": "arXiv: AI for software testing", "kind": "arxiv", "group": "research",
+      "query": "cat:cs.SE AND (abs:\"large language model\" OR abs:LLM OR abs:agent) AND (abs:testing OR abs:\"test generation\" OR abs:\"test case\")", "max": 30 },
+
+    { "id": "gh-promptfoo", "name": "promptfoo releases", "kind": "atom", "group": "tools", "url": "https://github.com/promptfoo/promptfoo/releases.atom", "max": 5 },
+    { "id": "gh-deepeval", "name": "DeepEval releases", "kind": "atom", "group": "tools", "url": "https://github.com/confident-ai/deepeval/releases.atom", "max": 5 },
+    { "id": "gh-inspect", "name": "Inspect AI releases", "kind": "atom", "group": "tools", "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases.atom", "max": 5 },
+    { "id": "gh-ragas", "name": "Ragas releases", "kind": "atom", "group": "tools", "url": "https://github.com/explodinggradients/ragas/releases.atom", "max": 5 },
+    { "id": "gh-phoenix", "name": "Arize Phoenix releases", "kind": "atom", "group": "tools", "url": "https://github.com/Arize-ai/phoenix/releases.atom", "max": 5 },
+    { "id": "gh-langfuse", "name": "Langfuse releases", "kind": "atom", "group": "tools", "url": "https://github.com/langfuse/langfuse/releases.atom", "max": 5 },
+    { "id": "gh-playwright", "name": "Playwright releases", "kind": "atom", "group": "testing", "url": "https://github.com/microsoft/playwright/releases.atom", "max": 5 },
+    { "id": "gh-playwright-mcp", "name": "Playwright MCP releases", "kind": "atom", "group": "testing", "url": "https://github.com/microsoft/playwright-mcp/releases.atom", "max": 5 },
+    { "id": "gh-claude-code", "name": "Claude Code releases", "kind": "atom", "group": "models", "url": "https://github.com/anthropics/claude-code/releases.atom", "max": 5 },
+
+    { "id": "simonw", "name": "Simon Willison", "kind": "atom", "group": "industry", "url": "https://simonwillison.net/atom/everything/", "max": 40 },
+    { "id": "hamel", "name": "Hamel Husain", "kind": "atom", "group": "industry", "url": "https://hamel.dev/index.xml", "max": 10 },
+    { "id": "eugeneyan", "name": "Eugene Yan", "kind": "atom", "group": "industry", "url": "https://eugeneyan.com/rss/", "max": 10 },
+    { "id": "hf-blog", "name": "Hugging Face blog", "kind": "atom", "group": "models", "url": "https://huggingface.co/blog/feed.xml", "max": 25 },
+    { "id": "openai-news", "name": "OpenAI news", "kind": "atom", "group": "models", "url": "https://openai.com/news/rss.xml", "max": 25 },
+    { "id": "google-ai", "name": "Google AI blog", "kind": "atom", "group": "models", "url": "https://blog.google/technology/ai/rss/", "max": 20 },
+    { "id": "latent-space", "name": "Latent Space", "kind": "atom", "group": "industry", "url": "https://www.latent.space/feed", "max": 10 },
+    { "id": "mot", "name": "Ministry of Testing", "kind": "atom", "group": "testing", "url": "https://www.ministryoftesting.com/contents.rss", "max": 20 },
+
+    { "id": "hn-evals", "name": "Hacker News: evals", "kind": "hn", "group": "industry", "query": "evals", "minPoints": 20, "max": 15 },
+    { "id": "hn-llm-testing", "name": "Hacker News: LLM testing", "kind": "hn", "group": "testing", "query": "LLM testing", "minPoints": 15, "max": 15 },
+    { "id": "hn-benchmark", "name": "Hacker News: benchmarks", "kind": "hn", "group": "models", "query": "benchmark LLM", "minPoints": 40, "max": 15 },
+    { "id": "hn-ai-agents-qa", "name": "Hacker News: AI QA agents", "kind": "hn", "group": "testing", "query": "AI QA agent", "minPoints": 10, "max": 10 }
+  ]
+}

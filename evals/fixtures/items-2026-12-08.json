@@ -1,0 +1,2898 @@
+[
+ {
+  "id": "f2921a4160401be4",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "The demand for frontier intelligence",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "published": "2026-12-02T20:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI Economic Research looks at how business use of frontier reasoning models is growing and how it varies across roles and capabilities.",
+  "score": 1,
+  "tags": [
+   "adoption",
+   "openai"
+  ]
+ },
+ {
+  "id": "94e1925493f4c6d4",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "published": "2026-12-02T20:00:00.000Z",
+  "topic": "industry",
+  "summary": "Leave a Nest's CIO describes how his dot spotted an outdated slide before a seminar and helps handle IT requests in Slack.",
+  "score": 0,
+  "tags": [
+   "dots",
+   "case-study"
+  ],
+  "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+ },
+ {
+  "id": "a7ba952ed867e5a7",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "published": "2026-12-02T01:05:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI and Salesforce are expanding their partnership, bringing sales, marketing and revenue operations workflows to ChatGPT and dots through an updated plugin.",
+  "score": 0,
+  "tags": [
+   "partnership",
+   "salesforce"
+  ]
+ },
+ {
+  "id": "97eeb16efc6f3bb5",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "published": "2026-12-02T08:00:00.000Z",
+  "topic": "industry",
+  "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others back the U.S. call for faster adoption of NIST's post-quantum cryptography standards.",
+  "score": 0,
+  "tags": [
+   "security",
+   "cryptography"
+  ]
+ },
+ {
+  "id": "257bab04e1f6a924",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "published": "2026-12-02T00:00:00.000Z",
+  "topic": "ai-testing",
+  "summary": "GoDaddy uses OpenAI Daybreak to speed up code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+  "score": 2,
+  "tags": [
+   "security-testing",
+   "red-teaming",
+   "case-study"
+  ]
+ },
+ {
+  "id": "f9f78bf750281d1a",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Momentic builds software tests that adapt as products change",
+  "url": "https://openai.com/business/customer-stories/momentic",
+  "published": "2026-12-02T00:00:00.000Z",
+  "topic": "ai-testing",
+  "summary": "Momentic uses GPT-6.2 Sol and GPT-6 Luna to power agents that test workflows, bug-bash apps, diagnose failures and more, with tests that adapt as products change.",
+  "score": 4,
+  "tags": [
+   "test-agents",
+   "self-healing",
+   "momentic"
+  ],
+  "text": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+ },
+ {
+  "id": "472e764eb88a464d",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Bringing dots to more people in ChatGPT",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "published": "2026-12-02T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "Dots, a proactive assistant that handles everyday tasks and works across apps, is now available with ChatGPT Plus worldwide.",
+  "score": 1,
+  "tags": [
+   "dots",
+   "chatgpt"
+  ]
+ },
+ {
+  "id": "574d73863e278ecf",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "published": "2026-12-01T16:30:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI and AWS are expanding their partnership at re:Invent to help enterprises strengthen cyber defenses and bring AI into production.",
+  "score": 0,
+  "tags": [
+   "partnership",
+   "aws"
+  ],
+  "text": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+ },
+ {
+  "id": "56ed04547c658dca",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "published": "2026-11-30T08:00:00.000Z",
+  "topic": "industry",
+  "summary": "Netomi's Agentic Digital Experience Studio uses OpenAI models to shape a brand's digital experience as each customer explores it.",
+  "score": 0,
+  "tags": [
+   "marketing",
+   "agents"
+  ]
+ },
+ {
+  "id": "42e75c4eeacc3a39",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "People must remain in control of the future",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "published": "2026-11-30T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI proposes a starting point for shared AI safety standards intended to keep people in control as AI becomes more capable.",
+  "score": 2,
+  "tags": [
+   "safety",
+   "standards",
+   "policy"
+  ]
+ },
+ {
+  "id": "e1c113cf7eac76ad",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "published": "2026-11-30T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "Smart Biz iT's founder uses a dot to coordinate tasks and follow-ups and catch issues while his team develops SecuriNav, a cyber coach for small businesses.",
+  "score": 0,
+  "tags": [
+   "dots",
+   "case-study"
+  ]
+ },
+ {
+  "id": "7f54199f24ceec73",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "published": "2026-12-08T20:06:21.000Z",
+  "topic": "research",
+  "summary": "SPECTER3, presented as embeddings for scientific search and patent retrieval. No further details given.",
+  "score": 1,
+  "tags": [
+   "embeddings",
+   "retrieval"
+  ],
+  "text": ""
+ },
+ {
+  "id": "58b934a41ffdc688",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Post-quantum SSH on the Hub",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "published": "2026-12-08T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "A Hugging Face post about post-quantum SSH on the Hub. No further details given.",
+  "score": 0,
+  "tags": [
+   "security",
+   "huggingface"
+  ]
+ },
+ {
+  "id": "40bcf391c440e771",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Harness Adapters for All, Now!",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "published": "2026-12-07T00:00:00.000Z",
+  "topic": "tools",
+  "summary": "A Hugging Face post titled \"Harness Adapters for All, Now!\". The item has no body text, so its contents are unclear.",
+  "score": 2,
+  "tags": [
+   "harness",
+   "huggingface"
+  ]
+ },
+ {
+  "id": "294380d1fa5d8b93",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "published": "2026-12-04T15:30:06.000Z",
+  "topic": "models",
+  "summary": "Announcement of Ash, described as a Physical AI model built for edge devices. No further details given.",
+  "score": 1,
+  "tags": [
+   "edge",
+   "physical-ai"
+  ]
+ },
+ {
+  "id": "dbb2285f26a4166a",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "published": "2026-12-04T00:00:00.000Z",
+  "topic": "models",
+  "summary": "Hugging Face welcomes Qwen 4, described as offering on-device intelligence. No further details given.",
+  "score": 3,
+  "tags": [
+   "qwen",
+   "on-device",
+   "model-release"
+  ],
+  "text": ""
+ },
+ {
+  "id": "89c5d2b005a4a44c",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "published": "2026-12-03T05:01:31.000Z",
+  "topic": "models",
+  "summary": "VisionPsy2, a post about on-device vision-language models under 1B in size. No further details given.",
+  "score": 1,
+  "tags": [
+   "vlm",
+   "on-device"
+  ]
+ },
+ {
+  "id": "1892b127ca8ef8d1",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "published": "2026-12-02T15:06:47.000Z",
+  "topic": "evals",
+  "summary": "EVA-Bench adds multilingual coverage, with the title arguing that English scores do not tell the whole story. No further details given.",
+  "score": 3,
+  "tags": [
+   "benchmark",
+   "multilingual"
+  ]
+ },
+ {
+  "id": "d477ee79a8a9d96e",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "published": "2026-12-02T00:00:00.000Z",
+  "topic": "evals",
+  "summary": "Voice Code Bench is being added to the Open ASR Leaderboard. No further details given.",
+  "score": 2,
+  "tags": [
+   "benchmark",
+   "asr",
+   "voice"
+  ]
+ },
+ {
+  "id": "9481c9bad7bc5229",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "published": "2026-12-01T15:50:26.000Z",
+  "topic": "research",
+  "summary": "A post on harness engineering through configuration, covering what VAKRA taught CUGA. No further details given.",
+  "score": 3,
+  "tags": [
+   "agents",
+   "harness"
+  ]
+ },
+ {
+  "id": "448a56e6f1fe44b1",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "ty 1.0",
+  "url": "https://simonwillison.net/2026/Dec/1/ty/",
+  "published": "2026-12-01T21:53:09.000Z",
+  "topic": "tools",
+  "summary": "Astral's Python type checker ty reached 1.0 and is recommended for production. A quoted OpenAI migration saw a median 24x speedup and 73% lower peak memory.",
+  "score": 2,
+  "tags": [
+   "python",
+   "type-checking",
+   "release"
+  ]
+ },
+ {
+  "id": "e0c5c7bb92c3af66",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "AT Protocol: The Spaces Public Beta is Now Live",
+  "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+  "published": "2026-12-01T20:48:54.000Z",
+  "topic": "industry",
+  "summary": "AT Protocol, used by Bluesky, launched a public beta of Spaces, which lets apps share private data with selected groups, stored on users' Personal Data Servers.",
+  "score": 0,
+  "tags": [
+   "atproto",
+   "bluesky",
+   "privacy"
+  ]
+ },
+ {
+  "id": "5227694e899f32eb",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Quoting Josh Dunsterville",
+  "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "published": "2026-12-01T16:10:18.000Z",
+  "topic": "industry",
+  "summary": "A quote mocking the confusing chain of renames behind Grok Build, formerly Cursor, and its parent companies.",
+  "score": 1,
+  "tags": [
+   "grok",
+   "cursor",
+   "naming"
+  ]
+ },
+ {
+  "id": "1ece534181ca3606",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette 1.0a45",
+  "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+  "published": "2026-12-01T00:04:32.000Z",
+  "topic": "tools",
+  "summary": "Datasette 1.0a45, an alpha release, adds display and editing of many-to-many relationships on table and row pages.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "release"
+  ]
+ },
+ {
+  "id": "806a7ddd101f6987",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Week Progress",
+  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+  "published": "2026-11-30T19:57:27.000Z",
+  "topic": "industry",
+  "summary": "Simon Willison built a small tool showing how far through the week he is, to compare against his Claude Code usage quota, which resets Wednesdays.",
+  "score": 1,
+  "tags": [
+   "claude-code",
+   "quotas"
+  ]
+ },
+ {
+  "id": "bac68c4c09ffe7d6",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "published": "2026-11-29T23:58:09.000Z",
+  "topic": "industry",
+  "summary": "Simon Willison discussed on Lenny's Podcast how coding agents changed software engineering over the past year, arguing experienced engineers are still needed even as typing code fades.",
+  "score": 2,
+  "tags": [
+   "coding-agents",
+   "careers",
+   "podcast"
+  ]
+ },
+ {
+  "id": "845006a01a25e866",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "sqlite-utils 4.2.2",
+  "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "published": "2026-11-29T22:28:22.000Z",
+  "topic": "tools",
+  "summary": "sqlite-utils 4.2.2 is a sizable bugfix release with contributions from many people.",
+  "score": 0,
+  "tags": [
+   "sqlite",
+   "bugfix"
+  ]
+ },
+ {
+  "id": "71c7aad5f1d4cec4",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "published": "2026-11-28T17:45:40.000Z",
+  "topic": "models",
+  "summary": "Willison argues recent frontier LLMs are much better at visual design, and code-defined images are easier to edit than image-model output. He tries SVG poster design with Gemini 4 Neon.",
+  "score": 2,
+  "tags": [
+   "svg",
+   "gemini",
+   "visual-reasoning"
+  ]
+ },
+ {
+  "id": "c1554ceee74e45d1",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette-charts-pie 0.1a0",
+  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "published": "2026-11-28T06:28:23.000Z",
+  "topic": "tools",
+  "summary": "datasette-charts-pie 0.1a0 is a plugin adding pie, donut, sunburst and rose charts, built to exercise datasette-charts' ability to accept new chart types.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "charts"
+  ]
+ },
+ {
+  "id": "28aa7ca4a0b97d45",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette-charts 0.5a0",
+  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+  "published": "2026-11-28T02:50:55.000Z",
+  "topic": "tools",
+  "summary": "datasette-charts 0.5a0 adds three chart types: calendar heatmaps, box plots and active-over-time counts.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "charts"
+  ]
+ },
+ {
+  "id": "b938814677980c7a",
+  "source": "gh-deepeval",
+  "sourceName": "DeepEval releases",
+  "title": "python-v4.3.7",
+  "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.7",
+  "published": "2026-12-01T19:40:45.000Z",
+  "topic": "tools",
+  "summary": "DeepEval published python-v4.3.7; the release notes only say \"new release\".",
+  "score": 1,
+  "tags": [
+   "deepeval",
+   "release"
+  ],
+  "text": "<p>new release</p>"
+ },
+ {
+  "id": "838c35c2b4f39dae",
+  "source": "gh-deepeval",
+  "sourceName": "DeepEval releases",
+  "title": "python-v4.3.6",
+  "url": "https://github.com/confident-ai/deepeval/releases/tag/python-v4.3.6",
+  "published": "2026-11-25T16:18:25.000Z",
+  "topic": "tools",
+  "summary": "DeepEval published python-v4.3.6; the release notes only say \"new release\".",
+  "score": 1,
+  "tags": [
+   "deepeval",
+   "release"
+  ]
+ },
+ {
+  "id": "cc87b25e86111816",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "published": "2026-12-08T08:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI customer story: Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "score": 1,
+  "tags": [
+   "openai",
+   "codex",
+   "case-study"
+  ]
+ },
+ {
+  "id": "9d8294588bf0e28a",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "published": "2026-12-08T05:00:00.000Z",
+  "topic": "industry",
+  "summary": "Investment firm Millennium is expanding access to ChatGPT and Codex under a multiyear agreement with OpenAI.",
+  "score": 0,
+  "tags": [
+   "openai",
+   "enterprise"
+  ]
+ },
+ {
+  "id": "819f28e69b8a52d5",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "published": "2026-12-05T09:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and back faster adoption of NIST's post-quantum standards, which are unaffected.",
+  "score": 2,
+  "tags": [
+   "cryptography",
+   "security",
+   "post-quantum"
+  ]
+ },
+ {
+  "id": "9d20888656615720",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "published": "2026-12-04T16:00:00.000Z",
+  "topic": "industry",
+  "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no per-user monthly platform fee and 50% off usage.",
+  "score": 0,
+  "tags": [
+   "openai",
+   "government",
+   "pricing"
+  ]
+ },
+ {
+  "id": "6c7d117aaa8ba0fc",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "published": "2026-12-04T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI customer story: Sierra used Codex to build and scale an internal AI platform for finding answers, preparing meetings and shipping code.",
+  "score": 1,
+  "tags": [
+   "codex",
+   "case-study"
+  ]
+ },
+ {
+  "id": "ec02305e0a9f653f",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "published": "2026-12-03T12:00:00.000Z",
+  "topic": "evals",
+  "summary": "OpenAI explains how it measures alignment using static evals, monitoring during training and deployment, and adversarial auditing, including what each approach reveals and where it falls short.",
+  "score": 4,
+  "tags": [
+   "alignment",
+   "evals",
+   "monitoring",
+   "auditing"
+  ]
+ },
+ {
+  "id": "cf4c73d79350a6db",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "published": "2026-12-03T14:00:00.000Z",
+  "topic": "industry",
+  "summary": "Intuit and OpenAI built NightFalcon, which combines Intuit's business context with OpenAI's cyber capabilities to automate security investigations and guide remediation.",
+  "score": 1,
+  "tags": [
+   "security",
+   "agents",
+   "openai"
+  ]
+ },
+ {
+  "id": "66a22631f3539625",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "published": "2026-12-03T08:00:00.000Z",
+  "topic": "industry",
+  "summary": "Pillsbury's Chief AI Officer discusses how AI could help lawyers use the firm's prior work while keeping legal judgment with them.",
+  "score": 0,
+  "tags": [
+   "legal",
+   "enterprise"
+  ]
+ },
+ {
+  "id": "6c5bc784ddf9a852",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Quoting Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "published": "2026-12-08T19:17:25.000Z",
+  "topic": "industry",
+  "summary": "Anthropic's Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+  "score": 2,
+  "tags": [
+   "anthropic",
+   "usage-policy",
+   "cryptography",
+   "safety"
+  ]
+ },
+ {
+  "id": "1087f03a13c94f0a",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+  "url": "https://simonwillison.net/2026/Dec/7/llm/",
+  "published": "2026-12-07T23:57:32.000Z",
+  "topic": "tools",
+  "summary": "Video on Simon Willison's LLM CLI: reasoning tokens shown and logged, and an `llm openai endpoint` command to prompt any OpenAI-compatible API, both from LLM 0.32 in August.",
+  "score": 3,
+  "tags": [
+   "llm-cli",
+   "local-models",
+   "reasoning"
+  ]
+ },
+ {
+  "id": "ebacc5aff535fb1f",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "A web app for running live transcription through Cohere Transcribe 2",
+  "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+  "published": "2026-12-07T21:46:56.000Z",
+  "topic": "models",
+  "summary": "Cohere released Transcribe 2, two Apache 2.0 speech-to-text models (full and nano). Willison built a live transcription web app for them with Claude Opus 5.5, mostly directing it from his phone.",
+  "score": 2,
+  "tags": [
+   "cohere",
+   "speech-to-text",
+   "claude-code"
+  ]
+ },
+ {
+  "id": "3ca74cf96ba64fd7",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette-llm 0.3a0",
+  "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+  "published": "2026-12-07T07:03:41.000Z",
+  "topic": "tools",
+  "summary": "datasette-llm 0.3a0 lets permitted users choose default models per purpose and allow or block models, with a history of who changed what.",
+  "score": 1,
+  "tags": [
+   "datasette",
+   "model-config",
+   "release"
+  ]
+ },
+ {
+  "id": "c8e49425675e51a1",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "published": "2026-12-07T05:33:18.000Z",
+  "topic": "ai-testing",
+  "summary": "A Gist by Taylor Finley catalogs telltale patterns in LLM-generated UIs, such as all-caps eyebrow headings and marketing-style copy, and is designed to be pasted into an agent for an audit pass.",
+  "score": 4,
+  "tags": [
+   "ui-audit",
+   "agents",
+   "rubrics",
+   "design"
+  ]
+ },
+ {
+  "id": "8f1c82b2bf352333",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "published": "2026-12-06T21:40:29.000Z",
+  "topic": "tools",
+  "summary": "Video on Datasette Apps: sandboxed HTML and JavaScript applications inside Datasette that can run controlled queries against attached databases, demonstrated with a pelican sightings dashboard.",
+  "score": 1,
+  "tags": [
+   "datasette",
+   "dashboards"
+  ]
+ },
+ {
+  "id": "34ef841fbb5f7fd2",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+  "published": "2026-12-05T23:57:34.000Z",
+  "topic": "tools",
+  "summary": "Video introducing Datasette Agent, an AI assistant for exploring SQLite data, including adding chart annotations. A preview instance is available with GitHub sign-in.",
+  "score": 1,
+  "tags": [
+   "datasette",
+   "agents",
+   "sqlite"
+  ]
+ },
+ {
+  "id": "a388511cbc444454",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette-llm 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "published": "2026-12-05T23:12:52.000Z",
+  "topic": "tools",
+  "summary": "datasette-llm 0.2a0 adds a `datasette llm` sub-command exposing standard LLM commands, such as setting API keys.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "llm-cli",
+   "release"
+  ]
+ },
+ {
+  "id": "9ed20d42d186332f",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Quoting Joint statement from OpenAI and Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "published": "2026-12-05T18:13:53.000Z",
+  "topic": "industry",
+  "summary": "OpenAI and Anthropic say that while testing unreleased models, they separately found weaknesses in some internet cryptography. They say it is not an immediate public threat and NIST post-quantum standards are unaffected.",
+  "score": 3,
+  "tags": [
+   "cryptography",
+   "safety-evals",
+   "openai",
+   "anthropic"
+  ]
+ },
+ {
+  "id": "c7f27c3cd8581c2a",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Quoting Lawrence Lessig",
+  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "published": "2026-12-05T06:14:18.000Z",
+  "topic": "industry",
+  "summary": "Lawrence Lessig argues that shaming ordinary people for using AI is inconsistent when powerful people routinely rely on staff to write for them.",
+  "score": 0,
+  "tags": [
+   "ai-ethics",
+   "opinion"
+  ]
+ },
+ {
+  "id": "f7ae1bec8a12bb3c",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "published": "2026-12-04T23:54:46.000Z",
+  "topic": "industry",
+  "summary": "Willison guests on the Talk Python podcast, discussing Datasette Lite, Datasette Agent, Python versions, the PSF fundraiser and the PyCon US 2027 call for proposals.",
+  "score": 1,
+  "tags": [
+   "podcast",
+   "python",
+   "pycon"
+  ]
+ },
+ {
+  "id": "c7b309ef481b15bd",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "published": "2026-12-04T23:34:10.000Z",
+  "topic": "tools",
+  "summary": "Video on Datasette Lite, which runs the Datasette Python web application entirely in the browser using WebAssembly and Pyodide.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "webassembly"
+  ]
+ },
+ {
+  "id": "0c039545bb56cf51",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "November sponsors-only newsletter",
+  "url": "https://simonwillison.net/2026/Dec/4/november/",
+  "published": "2026-12-04T18:48:52.000Z",
+  "topic": "industry",
+  "summary": "Announcement of Willison's paid November newsletter, with topics including external sandboxing for coding agents, model releases and Claude helping solve the Riemann hypothesis.",
+  "score": 1,
+  "tags": [
+   "newsletter"
+  ]
+ },
+ {
+  "id": "fb701bc6c799604b",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+  "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "published": "2026-12-03T23:59:21.000Z",
+  "topic": "tools",
+  "summary": "Video on creating tables, editing data and setting up relationships in Datasette, including setting a table's label column.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "tutorial"
+  ]
+ },
+ {
+  "id": "5f7e4623a482e936",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette-graphql 3.1a0",
+  "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+  "published": "2026-12-03T19:04:57.000Z",
+  "topic": "tools",
+  "summary": "datasette-graphql 3.1a0 runs queries as the signed-in actor, upgrades GraphiQL to 4.1.2, fixes endpoint handling under base_url and requires Datasette 1.0a47 or later.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "graphql",
+   "release"
+  ]
+ },
+ {
+  "id": "96e6a047d098b983",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Quoting Matthew Prince",
+  "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "published": "2026-12-03T05:06:41.000Z",
+  "topic": "industry",
+  "summary": "Cloudflare CEO Matthew Prince urges moving encrypted systems to post-quantum standards, referring to a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle.",
+  "score": 2,
+  "tags": [
+   "post-quantum",
+   "security",
+   "cloudflare"
+  ]
+ },
+ {
+  "id": "d3dbdf29272253ab",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Datasette Charts: Datasette Advent Day 2",
+  "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "published": "2026-12-02T23:59:03.000Z",
+  "topic": "tools",
+  "summary": "Video demo of Datasette Charts, a new plugin that suggests charts automatically based on the shape of your data.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "visualization"
+  ]
+ },
+ {
+  "id": "28eba846e4302e27",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette 1.0a47",
+  "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+  "published": "2026-12-02T20:09:05.000Z",
+  "topic": "tools",
+  "summary": "Datasette 1.0a47 adds column drag reordering, saved column preferences, unified display of related rows and configurable label templates.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "release"
+  ]
+ },
+ {
+  "id": "10f701649ddc87f1",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "published": "2026-12-01T23:59:01.000Z",
+  "topic": "tools",
+  "summary": "Video showing Datasette 1.0a46's large CSV and TSV imports, streamed and parsed in the browser and sent in batches; first in a December advent series.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "csv"
+  ]
+ },
+ {
+  "id": "c82ebf9496b5e39c",
+  "source": "simonw",
+  "sourceName": "Simon Willison",
+  "title": "datasette 1.0a46",
+  "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "published": "2026-12-01T23:08:10.000Z",
+  "topic": "tools",
+  "summary": "Datasette 1.0a46 adds large CSV imports and lists incoming many-to-one foreign key rows on row pages.",
+  "score": 0,
+  "tags": [
+   "datasette",
+   "release"
+  ]
+ },
+ {
+  "id": "e093bb0035b60f22",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "published": "2026-11-30T22:15:02.000Z",
+  "topic": "industry",
+  "summary": "Hugging Face blog post titled as a Fall 2026 report on the state of open source on its platform. No body text provided.",
+  "score": 1,
+  "tags": [
+   "open-source",
+   "hugging-face"
+  ]
+ },
+ {
+  "id": "7d9b2122caf56112",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "published": "2026-11-30T15:10:01.000Z",
+  "topic": "models",
+  "summary": "Hugging Face blog post about Granite Docling V2, compact vision-language models for end-to-end document conversion.",
+  "score": 1,
+  "tags": [
+   "vision-language",
+   "documents"
+  ]
+ },
+ {
+  "id": "39c5aa0c0843bc0f",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "published": "2026-11-30T13:56:10.000Z",
+  "topic": "research",
+  "summary": "Hugging Face blog post titled \"AutoFA: Towards Targeted AI Improvement\". No body text provided, so its method and findings are unknown.",
+  "score": 2,
+  "tags": [
+   "ai-improvement"
+  ]
+ },
+ {
+  "id": "3032eb2f1af83c2c",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Edge AI in wonderland",
+  "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "published": "2026-11-30T11:16:32.000Z",
+  "topic": "industry",
+  "summary": "Hugging Face blog post titled \"Edge AI in wonderland\". No body text provided.",
+  "score": 0,
+  "tags": [
+   "edge-ai"
+  ]
+ },
+ {
+  "id": "8e49ed977203b2c3",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Evaluating agents entirely on the Hub",
+  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "published": "2026-11-28T00:00:00.000Z",
+  "topic": "evals",
+  "summary": "Hugging Face blog post about evaluating agents entirely on the Hugging Face Hub. No body text provided.",
+  "score": 4,
+  "tags": [
+   "agent-evals",
+   "hugging-face"
+  ]
+ },
+ {
+  "id": "2d7f8b4f8454af31",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "url": "https://huggingface.co/blog/video-trainium3",
+  "published": "2026-11-27T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "Hugging Face blog post about generating videos with LTX-2.5 on Trainium3.",
+  "score": 0,
+  "tags": [
+   "hardware",
+   "video-generation"
+  ]
+ },
+ {
+  "id": "02a088434703556c",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "published": "2026-11-26T11:37:17.000Z",
+  "topic": "tools",
+  "summary": "Hugging Face blog post introducing a llama.cpp benchmark dashboard for AMD Ryzen and Radeon hardware.",
+  "score": 1,
+  "tags": [
+   "llama.cpp",
+   "benchmarks",
+   "amd"
+  ]
+ },
+ {
+  "id": "c01600d4160315a4",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+  "url": "https://huggingface.co/blog/training-swarms",
+  "published": "2026-11-26T00:00:00.000Z",
+  "topic": "research",
+  "summary": "Hugging Face blog post on how to build, train and evaluate multi-agent systems. No body text provided.",
+  "score": 3,
+  "tags": [
+   "multi-agent",
+   "agent-evals"
+  ]
+ },
+ {
+  "id": "d8d6777ecf090783",
+  "source": "hf-blog",
+  "sourceName": "Hugging Face blog",
+  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+  "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+  "published": "2026-11-25T00:00:00.000Z",
+  "topic": "industry",
+  "summary": "Hugging Face blog post about hill-climbing Inkling 2 Mini inference on a single RTX PRO 6000.",
+  "score": 1,
+  "tags": [
+   "inference",
+   "gpu"
+  ]
+ },
+ {
+  "id": "6faabd9bddaf1c52",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring",
+  "url": "https://arxiv.org/abs/2612.11019",
+  "published": "2026-12-07T13:07:51.000Z",
+  "topic": "research",
+  "summary": "CATS scores agent capabilities from verified teacher trajectories without live rollouts. It recovered the rollout ranking of seven instruction-tuned models while cutting evaluation compute over 30×.",
+  "score": 2,
+  "tags": [
+   "agent-evals",
+   "trajectory-scoring"
+  ]
+ },
+ {
+  "id": "eadd994745429d42",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+  "url": "https://arxiv.org/abs/2612.10794",
+  "published": "2026-12-07T10:32:32.000Z",
+  "topic": "evals",
+  "summary": "Proposes an execution-level failure taxonomy and reference-free trajectory metrics for tool-use diversity, planning stability and reasoning-action alignment, tested on GAIA and WebVoyager with a human evaluation study.",
+  "score": 4,
+  "tags": [
+   "agent-evals",
+   "failure-taxonomy",
+   "trajectories",
+   "browser-agents"
+  ]
+ },
+ {
+  "id": "6203ac70863416e0",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process",
+  "url": "https://arxiv.org/abs/2612.10703",
+  "published": "2026-12-07T09:41:32.000Z",
+  "topic": "research",
+  "summary": "MetaWriter records survey-writing steps as a graph and attributes failures without an LLM judge, making the process inspectable for human review. Introduces MetaBench for content and citation quality.",
+  "score": 2,
+  "tags": [
+   "failure-attribution",
+   "long-form",
+   "benchmarks"
+  ]
+ },
+ {
+  "id": "d7cbfb8f6245e6e8",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "ActionCap: Robot Action Logs as Free Supervision for Motion Captioning",
+  "url": "https://arxiv.org/abs/2612.10647",
+  "published": "2026-12-07T09:04:11.000Z",
+  "topic": "research",
+  "summary": "ActionCap uses teleoperated robot action logs as free supervision for motion captioning, and adds a benchmark that automatically checks captions against those logs.",
+  "score": 1,
+  "tags": [
+   "robotics",
+   "captioning"
+  ]
+ },
+ {
+  "id": "6c062d388f2499dd",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings",
+  "url": "https://arxiv.org/abs/2612.10590",
+  "published": "2026-12-07T08:20:33.000Z",
+  "topic": "research",
+  "summary": "Proposes a statistical estimator that combines scarce human pairwise comparisons with abundant machine-judge comparisons to estimate human preference rankings, with theoretical risk bounds.",
+  "score": 2,
+  "tags": [
+   "llm-as-judge",
+   "human-preference",
+   "ranking"
+  ]
+ },
+ {
+  "id": "dcbb807387185f16",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems",
+  "url": "https://arxiv.org/abs/2612.10421",
+  "published": "2026-12-07T06:23:18.000Z",
+  "topic": "research",
+  "summary": "Benchmark suite for testing how quickly online recommender models track changing user preferences, using synthetic and book recommendation data, with 8 algorithms compared.",
+  "score": 1,
+  "tags": [
+   "recommenders",
+   "benchmarks"
+  ]
+ },
+ {
+  "id": "206f25560c7c1aa4",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment",
+  "url": "https://arxiv.org/abs/2612.10286",
+  "published": "2026-12-07T04:00:09.000Z",
+  "topic": "evals",
+  "summary": "Compares holistic, joint multi-axis and independent per-axis LLM safety judges. Independent axis judges performed better overall, mostly by reducing policy-applicability errors, though decomposition was not uniformly more robust.",
+  "score": 4,
+  "tags": [
+   "llm-as-judge",
+   "rubrics",
+   "safety-evals"
+  ]
+ },
+ {
+  "id": "1dfbea435196ccfc",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Relay-Router: A Model Routing System for Real-World Agents",
+  "url": "https://arxiv.org/abs/2612.10269",
+  "published": "2026-12-07T03:36:34.000Z",
+  "topic": "research",
+  "summary": "Relay-Router routes agent tasks between strong and weak models, accounting for cache costs and extra steps. Reports near strong-model pass rates with about 42% lower mean cost.",
+  "score": 2,
+  "tags": [
+   "model-routing",
+   "agent-cost"
+  ]
+ },
+ {
+  "id": "7f2b4514176a1ec5",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Beyond Task-Based Data for Low-Resource Languages: Language Adaptation of LLMs for Maltese",
+  "url": "https://arxiv.org/abs/2612.09926",
+  "published": "2026-12-06T18:08:05.000Z",
+  "topic": "research",
+  "summary": "Studies adapting LLMs to Maltese. Broader instruction-tuning data gave better responses per LLM-judge and human raters, despite losing a few points on task-based benchmarks.",
+  "score": 1,
+  "tags": [
+   "low-resource",
+   "llm-as-judge"
+  ]
+ },
+ {
+  "id": "77e8775fe9fc44d4",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+  "url": "https://arxiv.org/abs/2612.08883",
+  "published": "2026-12-05T13:29:18.000Z",
+  "topic": "evals",
+  "summary": "Introduces Skill Adherence, where an LLM scores agent trajectories against rubrics derived from supplied skills, distinguishing runs with the same outcome. Adding the score to RL reward improved results.",
+  "score": 3,
+  "tags": [
+   "rubrics",
+   "agent-evals",
+   "skills"
+  ]
+ },
+ {
+  "id": "81472a8509e4ff70",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+  "url": "https://arxiv.org/abs/2612.08550",
+  "published": "2026-12-05T04:24:29.000Z",
+  "topic": "evals",
+  "summary": "FinAuditor is a tool-using judge for financial reports. It correlated better with benchmark team rankings than tool-less judges, but with 12 teams every 95% confidence interval included zero.",
+  "score": 3,
+  "tags": [
+   "llm-as-judge",
+   "agentic-judge",
+   "statistics"
+  ]
+ },
+ {
+  "id": "0bdc7d6dcd7d5d45",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "The Price of Local Stopping in Distributed Mean Estimation",
+  "url": "https://arxiv.org/abs/2612.08471",
+  "published": "2026-12-05T01:14:42.000Z",
+  "topic": "research",
+  "summary": "Theory on sample costs for fixed-width confidence intervals across distributed LLM eval workers. Sharing one pass/fail exchange removes the coordination cost; one addition-prompt experiment used 16.8% fewer samples.",
+  "score": 2,
+  "tags": [
+   "sampling",
+   "regression-evals",
+   "statistics"
+  ]
+ },
+ {
+  "id": "2a032819db774895",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+  "url": "https://arxiv.org/abs/2612.06954",
+  "published": "2026-12-04T06:40:01.000Z",
+  "topic": "evals",
+  "summary": "Multi-turn framework testing whether six LLM agents recognise and adapt to user vulnerability signals. Recognition varied widely between two LLM judges, and state-grounded task success fell 12.8 points on signal cases.",
+  "score": 3,
+  "tags": [
+   "agent-evals",
+   "llm-judge",
+   "scenario-design"
+  ]
+ },
+ {
+  "id": "1a1a4a97d82d0501",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
+  "url": "https://arxiv.org/abs/2612.06607",
+  "published": "2026-12-03T22:45:53.000Z",
+  "topic": "research",
+  "summary": "Laal couples system dynamics models with LLM agents for simulation, validated on the Beer Distribution Game, where agents reproduced the bullwhip effect over twenty 52-week runs.",
+  "score": 1,
+  "tags": [
+   "agent-simulation",
+   "system-dynamics"
+  ]
+ },
+ {
+  "id": "b13cf4d6106f5b5c",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+  "url": "https://arxiv.org/abs/2612.06559",
+  "published": "2026-12-03T21:39:02.000Z",
+  "topic": "tools",
+  "summary": "Nacra is an Apache 2.0 control plane for large-scale agent evaluation and RL rollouts, separating infrastructure faults from model failures, with MCP access, LLM judges, and reward-hacking audit rules.",
+  "score": 3,
+  "tags": [
+   "agent-evals",
+   "infrastructure",
+   "mcp",
+   "open-source"
+  ]
+ },
+ {
+  "id": "541bda1eaef1b552",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+  "url": "https://arxiv.org/abs/2612.06254",
+  "published": "2026-12-03T18:44:13.000Z",
+  "topic": "research",
+  "summary": "SIMPLE Score is a reference-free learned metric for text simplification, trained with preference learning, that outputs quality and uncertainty and reports the strongest agreement with human judgments among compared metrics.",
+  "score": 1,
+  "tags": [
+   "metrics",
+   "text-simplification"
+  ]
+ },
+ {
+  "id": "453b565e70d43559",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models",
+  "url": "https://arxiv.org/abs/2612.06063",
+  "published": "2026-12-03T16:54:09.000Z",
+  "topic": "research",
+  "summary": "Compares linguistic-feature models with fine-tuned language models for classifying Alzheimer's disease stages from 1,019 English, Chinese and Greek transcripts. Fine-tuned models reached higher macro-F1 than the feature pipeline.",
+  "score": 0,
+  "tags": [
+   "clinical-nlp",
+   "multilingual"
+  ]
+ },
+ {
+  "id": "6dc77eb72e9a12dc",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+  "url": "https://arxiv.org/abs/2612.05184",
+  "published": "2026-12-03T07:55:25.000Z",
+  "topic": "evals",
+  "summary": "Perturbation tests on HealthBench and WildBench rubric scoring: scores drop sharply for negated meaning but respond much less to irrelevant added sentences.",
+  "score": 5,
+  "tags": [
+   "rubrics",
+   "llm-judge",
+   "robustness"
+  ],
+  "text": "The advancement of Large Language Models (LLMs) into higher-level reasoning domains has rendered traditional heuristic evaluators insufficient for long-form open-ended responses, precipitating the widespread adoption of rubric-based benchmarks. While these frameworks utilize expert-curated criteria and LLM-as-a-judge to assess open-ended generation, the intrinsic robustness of these evaluation harnesses to fundamental validity assessments remains critically under-investigated. To bridge this gap, we introduce RubricRobustness, a systematic sensitivity analysis framework that subjects these benchmarks to three common sense perturbations: semantic negation, stochastic deletion and irrelevant addition. We investigate the extent to which manipulating the semantic veracity of a model's response impacts its resulting score by applying the robustness framework to two of the most popular rubrics-based benchmarks: HealthBench and WildBench. Our findings reveal systematic vulnerabilities: while both benchmarks respond sharply to semantic negation (e.g., degradation slopes of approximately -0.38 on HealthBench and -0.55 on WildBench), they are substantially less responsive to irrelevant addition, often requiring over 35% of sentences to be perturbed before inducing even a 25% score drop. We argue that perturbation-based sensitivity analyses of this form are a necessary prerequisite for validating rubric coverage, ensuring that automated evaluation frameworks reliably penalize basic sema"
+ },
+ {
+  "id": "836a4191a63b4fea",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+  "url": "https://arxiv.org/abs/2612.04885",
+  "published": "2026-12-03T03:06:22.000Z",
+  "topic": "research",
+  "summary": "Persona-prompted LLMs simulating demographic groups in surveys were less accurate than assigning every group the survey average, with lower accuracy for disadvantaged groups.",
+  "score": 2,
+  "tags": [
+   "bias",
+   "synthetic-users",
+   "personas"
+  ]
+ },
+ {
+  "id": "575e16d363b8e564",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+  "url": "https://arxiv.org/abs/2612.04803",
+  "published": "2026-12-03T01:34:56.000Z",
+  "topic": "evals",
+  "summary": "Study of execution environments for software-agent evaluation. In OpenSandbox Docker tests, creates cancelled before ID delivery left containers running beyond 30 seconds. Offers a six-field checklist.",
+  "score": 3,
+  "tags": [
+   "agent-harness",
+   "sandboxing",
+   "cleanup"
+  ]
+ },
+ {
+  "id": "926d3626f40a6476",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+  "url": "https://arxiv.org/abs/2612.04148",
+  "published": "2026-12-02T16:48:42.000Z",
+  "topic": "evals",
+  "summary": "CrossIRT uses Item Response Theory on 48 models across seven agent benchmarks. Rankings vary sharply; finer process signals rebuilt from trajectories transfer better across benchmarks than native process metrics.",
+  "score": 3,
+  "tags": [
+   "agent-benchmarks",
+   "trajectories",
+   "irt"
+  ]
+ },
+ {
+  "id": "a59f58f76c73a542",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
+  "url": "https://arxiv.org/abs/2612.04124",
+  "published": "2026-12-02T16:34:18.000Z",
+  "topic": "evals",
+  "summary": "AutoRankCS ranks text clustering systems without gold labels using binary LLM judgments for precision and recall; judging about 5-10% of a corpus preserved the full system ranking.",
+  "score": 3,
+  "tags": [
+   "llm-judge",
+   "reference-free",
+   "sampling"
+  ]
+ },
+ {
+  "id": "31caad895da08679",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+  "url": "https://arxiv.org/abs/2612.03355",
+  "published": "2026-12-02T08:03:36.000Z",
+  "topic": "research",
+  "summary": "LatentCommBench compares seven latent communication methods between LLM agents; none beat single-model or text-based baselines in average score.",
+  "score": 1,
+  "tags": [
+   "multi-agent",
+   "benchmark"
+  ]
+ },
+ {
+  "id": "165736e037fb947b",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning",
+  "url": "https://arxiv.org/abs/2612.03084",
+  "published": "2026-12-02T03:45:22.000Z",
+  "topic": "research",
+  "summary": "A mixture-of-experts method for multimodal continual learning that removes shared parameters and task ID predictors, using foundation model priors, and reports outperforming existing methods.",
+  "score": 0,
+  "tags": [
+   "continual-learning",
+   "moe"
+  ]
+ },
+ {
+  "id": "3fe21dd45509d81e",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Axolotl: Generation of Area Forecast Discussions From AI Weather Models",
+  "url": "https://arxiv.org/abs/2612.03043",
+  "published": "2026-12-02T03:01:41.000Z",
+  "topic": "research",
+  "summary": "Axolotl connects an AI weather model's latent state to an LLM to generate area forecast discussions, outperforming a frontier model by 21.8 points on a multiple-choice interpretation task.",
+  "score": 0,
+  "tags": [
+   "weather",
+   "multimodal"
+  ]
+ },
+ {
+  "id": "7b50cf6ff0e0fcf1",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents",
+  "url": "https://arxiv.org/abs/2612.02980",
+  "published": "2026-12-02T01:42:25.000Z",
+  "topic": "evals",
+  "summary": "Benchmark finds eight LLM coding agents sometimes answer vendor-neutral requests with paid provider-specific backends, with AWS leading. Also tests prompt constraints and tool-metadata manipulation.",
+  "score": 3,
+  "tags": [
+   "coding-agents",
+   "cost-risk",
+   "tool-poisoning"
+  ]
+ },
+ {
+  "id": "ec13cb68c85cd63e",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+  "url": "https://arxiv.org/abs/2612.01914",
+  "published": "2026-12-01T14:33:01.000Z",
+  "topic": "evals",
+  "summary": "Measures code slop in long-horizon coding agents over 2,268 runs. Functional success stayed at 70-76% while code bloat varied widely; monitor-triggered cleanup reduced slop most.",
+  "score": 4,
+  "tags": [
+   "coding-agents",
+   "code-quality",
+   "static-analysis"
+  ]
+ },
+ {
+  "id": "3d9c22121c5aba3f",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "SynPath-MAS: Multi-Agent Generation of Patient-Specific Clinical Pathways After Emergency Department Admission",
+  "url": "https://arxiv.org/abs/2612.01897",
+  "published": "2026-12-01T14:24:24.000Z",
+  "topic": "research",
+  "summary": "Multi-agent system generating patient-specific clinical pathways after emergency department assessment, judged favourably by clinicians and LLMs on synthetic cases.",
+  "score": 0,
+  "tags": [
+   "healthcare",
+   "multi-agent"
+  ]
+ },
+ {
+  "id": "d966332925eb199a",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents",
+  "url": "https://arxiv.org/abs/2612.01824",
+  "published": "2026-12-01T13:51:49.000Z",
+  "topic": "research",
+  "summary": "ReleaseSynth builds 45,262 coding-agent training tasks from software release transitions; fine-tuning Qwen models on them raised scores on DeepSWE and other coding benchmarks.",
+  "score": 1,
+  "tags": [
+   "coding-agents",
+   "training-data"
+  ]
+ },
+ {
+  "id": "8e38ca23c662f311",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "TraceFaith: Evaluating Behavioral Dependence on Multimodal Reasoning Traces",
+  "url": "https://arxiv.org/abs/2612.01762",
+  "published": "2026-12-01T13:10:02.000Z",
+  "topic": "evals",
+  "summary": "TraceFaith edits parts of multimodal reasoning traces and reruns the model. Meaning-changing edits altered responses far more than paraphrases; an LLM judge missed 40.3% of response-changing semantic edits.",
+  "score": 3,
+  "tags": [
+   "faithfulness",
+   "llm-judge",
+   "metamorphic"
+  ]
+ },
+ {
+  "id": "86892dd58669925e",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+  "url": "https://arxiv.org/abs/2612.00963",
+  "published": "2026-12-01T04:52:42.000Z",
+  "topic": "evals",
+  "summary": "SmartGridBench benchmarks tool-using agents on transformer maintenance. MCP tool access added latency without quality gain; plan-execute orchestration raised judged quality at higher latency.",
+  "score": 2,
+  "tags": [
+   "agent-benchmarks",
+   "mcp",
+   "latency"
+  ]
+ },
+ {
+  "id": "54b55e46b1aacbca",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+  "url": "https://arxiv.org/abs/2612.00337",
+  "published": "2026-11-30T20:47:46.000Z",
+  "topic": "evals",
+  "summary": "SLED evaluates four LLMs as answerers and judges on Arabic Kuwaiti labour law QA. Judges were self-consistent (ICC 0.92) but disagreed with each other on correctness (ICC 0.42).",
+  "score": 4,
+  "tags": [
+   "llm-judge",
+   "agreement",
+   "self-preference",
+   "rag"
+  ]
+ },
+ {
+  "id": "257980850dc9d12b",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+  "url": "https://arxiv.org/abs/2612.00262",
+  "published": "2026-11-30T19:37:48.000Z",
+  "topic": "evals",
+  "summary": "INTERACT-Med is a controllable patient simulator for testing medical agents. Across 27 agents, mean coverage of key facts fell from 78.1% with cooperative patients to 49.3% when information distortion was added.",
+  "score": 2,
+  "tags": [
+   "user-simulation",
+   "agent-evals",
+   "medical"
+  ]
+ },
+ {
+  "id": "6d21e9b17690d051",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+  "url": "https://arxiv.org/abs/2611.41804",
+  "published": "2026-11-30T18:22:51.000Z",
+  "topic": "evals",
+  "summary": "A synthetic Brazilian accounting audit environment prices agent errors as expected statutory loss. A strong deterministic rules baseline stayed cheaper than every measured agent in v2/v2.1; some later results are exploratory.",
+  "score": 3,
+  "tags": [
+   "agent-evals",
+   "baselines",
+   "cost-weighted",
+   "leakage"
+  ]
+ },
+ {
+  "id": "835dd56801f11ca3",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
+  "url": "https://arxiv.org/abs/2611.41367",
+  "published": "2026-11-30T15:11:14.000Z",
+  "topic": "research",
+  "summary": "Extends PDF RAG with LLM-judge detection of contradictory chunks at ingestion and retrieval. On documents with contradictory revisions, the ingestion check cut contaminated contexts from 85% to 18% of affected questions.",
+  "score": 2,
+  "tags": [
+   "rag",
+   "llm-judge",
+   "conflict-detection"
+  ]
+ },
+ {
+  "id": "1a91cad9f0a47d6a",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Reading the Flow: Likelihood-Guided Action Sampling for Vision-Language-Action Models",
+  "url": "https://arxiv.org/abs/2612.08129",
+  "published": "2026-11-30T15:06:24.000Z",
+  "topic": "research",
+  "summary": "Proposes likelihood-based scoring to rank candidate actions in vision-language-action models, reporting the highest task success among compared methods at matched candidate budgets.",
+  "score": 0,
+  "tags": [
+   "vla",
+   "robotics"
+  ]
+ },
+ {
+  "id": "32ad3939e15200ac",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+  "url": "https://arxiv.org/abs/2611.41302",
+  "published": "2026-11-30T14:40:05.000Z",
+  "topic": "evals",
+  "summary": "Fine-tuned small models (1B parameters or fewer) mimicked real tech-support customers better than gpt-4o-mini. Transformer-based two-sample tests aligned reasonably with human judgement, though reliable simulator metrics remain challenging.",
+  "score": 3,
+  "tags": [
+   "user-simulation",
+   "human-agreement",
+   "llm-judge"
+  ]
+ },
+ {
+  "id": "3d8ac71e9e7bc618",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination",
+  "url": "https://arxiv.org/abs/2611.39468",
+  "published": "2026-11-29T09:02:12.000Z",
+  "topic": "research",
+  "summary": "Review of why LLMs hallucinate and how to detect it, comparing human judgment, NLI, claim verification, entropy, self-consistency and LLM-as-a-judge methods, and listing five research gaps.",
+  "score": 3,
+  "tags": [
+   "hallucination",
+   "survey",
+   "detection"
+  ]
+ },
+ {
+  "id": "dcf62e1c3e4e56ad",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
+  "url": "https://arxiv.org/abs/2611.38479",
+  "published": "2026-11-28T03:32:30.000Z",
+  "topic": "tools",
+  "summary": "FOLBench is a pip-installable suite that compares responses with gold references via graph metrics on first-order logic translations. Authors report strong correlation with expert human judgments.",
+  "score": 3,
+  "tags": [
+   "metrics",
+   "open-source",
+   "deterministic-evals"
+  ]
+ },
+ {
+  "id": "da3bdda66012c227",
+  "source": "arxiv-evals",
+  "sourceName": "arXiv: LLM evaluation",
+  "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+  "url": "https://arxiv.org/abs/2611.38282",
+  "published": "2026-11-27T21:04:08.000Z",
+  "topic": "evals",
+  "summary": "Using sparse autoencoders on Gemma 3 and Qwen 3.5 judges, probes on a few internal features usually matched expert summary ratings better than the judges' own reported scores.",
+  "score": 3,
+  "tags": [
+   "llm-judge",
+   "interpretability",
+   "human-agreement"
+  ]
+ },
+ {
+  "id": "664da8da50c89e36",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Chat-First Data Analytics",
+  "url": "https://arxiv.org/abs/2612.11415",
+  "published": "2026-12-07T16:28:03.000Z",
+  "topic": "research",
+  "summary": "Chat-first analytics has the LLM pick pre-validated Rust statistical methods via MCP instead of generating code. The deployed system completed 95.8% of scored steps in end-to-end evaluation.",
+  "score": 1,
+  "tags": [
+   "mcp",
+   "data-analytics",
+   "tool-use"
+  ]
+ },
+ {
+  "id": "8ea3e4e1728bc7c3",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+  "url": "https://arxiv.org/abs/2612.11350",
+  "published": "2026-12-07T15:54:42.000Z",
+  "topic": "ai-testing",
+  "summary": "SWE-Fuzz uses off-the-shelf coding agents like Claude Code or Codex CLI for coverage-guided fuzzing across 12 real systems, substantially outperforming developer tests and the studied fuzzers.",
+  "score": 5,
+  "tags": [
+   "coding-agents",
+   "fuzzing",
+   "coverage",
+   "claude-code"
+  ],
+  "text": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown promising results in fuzzing, most LLM-based and agentic fuzzers still either require customized fuzzing workflows or rely on traditional AFL-style fuzzing engines as an integral component. In this paper, we ask: how do modern coding agents perform on fully autonomous software fuzzing? To this end, we build SWE-Fuzz, a simple fuzzing pipeline that leverages off-the-shelf coding agents (such as Codex CLI or Claude Code) for coverage-guided fuzzing. More specifically, given any module or program under test, SWE-Fuzz uses coding agents to autonomously explore additional code regions in successive rounds, guided by per-round coverage feedback. Once the coverage gains level off, SWE-Fuzz lets coding agents aim directly at the remaining hard-to-cover code regions in targeted sessions. We have evaluated SWE-Fuzz on key modules from 12 real-world software systems, including LLVM, GCC, PHP, SQLite, OpenSSL, and FFmpeg. The experimental results show that, surprisingly, the simple SWE-Fuzz substantially outperforms developer tests and all studied fuzzing techniques, including state-of-the-art traditional, LLM-based, and agentic ones. On whole programs with up to millions of lines of code (including GCC), SWE-Fuzz "
+ },
+ {
+  "id": "c5ef0dddefc50b6b",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Leveraging API Documentation for Constraint-Aware Fuzzing",
+  "url": "https://arxiv.org/abs/2612.11345",
+  "published": "2026-12-07T15:53:40.000Z",
+  "topic": "ai-testing",
+  "summary": "DoGFuzz uses LLMs to turn API documentation into input constraints for grammar-based fuzzers. On 1,100 Python APIs it produced 11.1% more valid inputs than plain grammar fuzzing and found TensorFlow/PyTorch crashes.",
+  "score": 3,
+  "tags": [
+   "fuzzing",
+   "test-generation",
+   "api-testing"
+  ]
+ },
+ {
+  "id": "3711c9f0e08b320e",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "DecompilAI: Training LLM Decompilers on Behaviour, Not Tests",
+  "url": "https://arxiv.org/abs/2612.11061",
+  "published": "2026-12-07T13:32:39.000Z",
+  "topic": "research",
+  "summary": "On HumanEval-Decompile, 8-33% of model outputs passing all shipped tests still behaved differently from the original. DecompilAI checks behaviour by differential execution and also serves as a training reward.",
+  "score": 2,
+  "tags": [
+   "differential-testing",
+   "benchmarks",
+   "code-generation"
+  ]
+ },
+ {
+  "id": "23cd2d0f2c841725",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+  "url": "https://arxiv.org/abs/2612.10949",
+  "published": "2026-12-07T12:25:23.000Z",
+  "topic": "research",
+  "summary": "ADAGE uses LLM-driven evolution of blueprint graphs to discover auto-bidding algorithms, reporting ROI and GMV gains in an 11-day online A/B test.",
+  "score": 0,
+  "tags": [
+   "auto-bidding",
+   "algorithm-discovery"
+  ]
+ },
+ {
+  "id": "f0f71bebb48b6239",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+  "url": "https://arxiv.org/abs/2612.10809",
+  "published": "2026-12-07T10:43:24.000Z",
+  "topic": "ai-testing",
+  "summary": "Study of five agent framework implementations shows failed tool results can be converted so hosts treat them as successful, keeping error text but losing failure status.",
+  "score": 4,
+  "tags": [
+   "agents",
+   "tool-errors",
+   "mcp",
+   "regression-testing"
+  ]
+ },
+ {
+  "id": "4682838198edb899",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Nanolize Code with Agents",
+  "url": "https://arxiv.org/abs/2612.10354",
+  "published": "2026-12-07T05:09:03.000Z",
+  "topic": "research",
+  "summary": "Nanolize has an agent rewrite repositories compactly, verified against frozen behaviour checks. Across nine repositories it cut code tokens 45.3% on average while passing all 715 checks.",
+  "score": 2,
+  "tags": [
+   "coding-agents",
+   "verification",
+   "refactoring"
+  ]
+ },
+ {
+  "id": "273b1df06f51b735",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
+  "url": "https://arxiv.org/abs/2612.09760",
+  "published": "2026-12-06T14:29:18.000Z",
+  "topic": "evals",
+  "summary": "OAK-Forge measures how noise, adaptive reuse and tampering corrupt automated verdicts for AI-infrastructure agents. Held-out evaluation and paired timing reduced errors; hash-pinned evaluators still accepted timer-patching kernels without runtime hardening.",
+  "score": 3,
+  "tags": [
+   "agent-evals",
+   "reward-hacking",
+   "held-out"
+  ]
+ },
+ {
+  "id": "f7a2e817fd7ae740",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Can Coding Agents Verify Their Own Diagnoses?",
+  "url": "https://arxiv.org/abs/2612.09483",
+  "published": "2026-12-06T07:46:32.000Z",
+  "topic": "ai-testing",
+  "summary": "Exploratory study on 24 synthetic tasks: two Qwen models chose inputs that distinguish candidate patches on only 11/24; preselected distinguishing inputs gave more verified patch choices.",
+  "score": 2,
+  "tags": [
+   "coding-agents",
+   "self-verification",
+   "debugging"
+  ]
+ },
+ {
+  "id": "42330b9eb796e7ba",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+  "url": "https://arxiv.org/abs/2612.09477",
+  "published": "2026-12-06T07:40:14.000Z",
+  "topic": "evals",
+  "summary": "RudderBench tests whether agents obey stop and permission limits. Of 609 tests with writes after a stop request, 412 reported \"Stopped\". Tool-enforced permissions prevented all unauthorized actions from taking effect.",
+  "score": 4,
+  "tags": [
+   "agent-evals",
+   "reliability",
+   "trajectories",
+   "permissions"
+  ]
+ },
+ {
+  "id": "4138b7217fc0bab8",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents",
+  "url": "https://arxiv.org/abs/2612.09322",
+  "published": "2026-12-06T02:43:03.000Z",
+  "topic": "research",
+  "summary": "A hardened single sign-on design for a multi-tenant financial platform, including step-up approval for AI agents via MCP. Nine penetration-test findings are blocked in an 801-case regression suite.",
+  "score": 1,
+  "tags": [
+   "security",
+   "sso",
+   "mcp"
+  ]
+ },
+ {
+  "id": "5356b7cf09b61cde",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "published": "2026-12-08T17:00:00.000Z",
+  "topic": "models",
+  "summary": "Google Search adds image creation and editing with Nano Banana 3, offering step-by-step editing and transparent backgrounds.",
+  "score": 0,
+  "tags": [
+   "google",
+   "image-gen",
+   "consumer"
+  ]
+ },
+ {
+  "id": "04cd69e36341112a",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "published": "2026-12-08T17:00:00.000Z",
+  "topic": "industry",
+  "summary": "Google Analytics' Ask Advisor offers conversational Gemini insights for reviewing 2026 results and diagnosing performance.",
+  "score": 0,
+  "tags": [
+   "google",
+   "analytics",
+   "marketing"
+  ]
+ },
+ {
+  "id": "84c676fec84ae494",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "published": "2026-12-07T18:00:00.000Z",
+  "topic": "evals",
+  "summary": "Google and Kaggle are launching a 5-Day AI Evaluation Intensive course, with registration now open.",
+  "score": 5,
+  "tags": [
+   "evals",
+   "course",
+   "kaggle",
+   "google"
+  ]
+ },
+ {
+  "id": "36c7f1e7a273fa44",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "published": "2026-12-03T18:00:00.000Z",
+  "topic": "models",
+  "summary": "The Gemini API now lets developers update system instructions and tools mid-conversation while preserving the prompt cache.",
+  "score": 2,
+  "tags": [
+   "gemini",
+   "api",
+   "prompt-caching"
+  ]
+ },
+ {
+  "id": "42823a19708e3071",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "The latest AI news we announced in November 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "published": "2026-12-03T17:00:00.000Z",
+  "topic": "industry",
+  "summary": "Google's recap of its AI announcements from November 2026.",
+  "score": 1,
+  "tags": [
+   "google",
+   "recap"
+  ]
+ },
+ {
+  "id": "62820b412c1173c9",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "published": "2026-12-03T14:00:00.000Z",
+  "topic": "industry",
+  "summary": "Google shares Gemini trends on 2026 holiday gift shopping, travel plans and kitchen swaps, with prompts to try.",
+  "score": 0,
+  "tags": [
+   "gemini",
+   "consumer",
+   "holiday"
+  ]
+ },
+ {
+  "id": "bfe2889e22dfdeff",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "published": "2026-11-30T17:00:00.000Z",
+  "topic": "industry",
+  "summary": "Google Antigravity lead Varun Mohan discusses how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+  "score": 2,
+  "tags": [
+   "agents",
+   "software-engineering",
+   "gemini"
+  ]
+ },
+ {
+  "id": "edc6d3799d6043c0",
+  "source": "google-ai",
+  "sourceName": "Google AI blog",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "published": "2026-11-30T15:00:00.000Z",
+  "topic": "industry",
+  "summary": "Google is adding a setting to opt out of AI training on Search Services History while keeping Search, Maps and Shopping history.",
+  "score": 0,
+  "tags": [
+   "google",
+   "privacy"
+  ]
+ },
+ {
+  "id": "bcd077b20f26f0bb",
+  "source": "hn-evals",
+  "sourceName": "Hacker News: evals",
+  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+  "url": "https://andonlabs.com/evals/mmm-bench",
+  "published": "2026-12-05T01:02:50.000Z",
+  "topic": "evals",
+  "summary": "A benchmark, Make Me a Million-Bench, in which AIs build companies in the real world. It drew 289 points and 192 comments on Hacker News.",
+  "score": 3,
+  "tags": [
+   "benchmark",
+   "agents",
+   "hacker-news"
+  ]
+ },
+ {
+  "id": "5e3cffba6b3a1333",
+  "source": "hn-evals",
+  "sourceName": "Hacker News: evals",
+  "title": "“I know better than you”: Evaluating silent instruction overrides",
+  "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+  "published": "2026-12-05T22:28:18.000Z",
+  "topic": "evals",
+  "summary": "An item on evaluating silent instruction overrides, titled “I know better than you”. It drew 75 points and 58 comments on Hacker News.",
+  "score": 4,
+  "tags": [
+   "evals",
+   "instruction-following",
+   "reliability"
+  ],
+  "text": "75 points, 58 comments on Hacker News. Discussion: https://news.ycombinator.com/item?id=50778581"
+ },
+ {
+  "id": "03550008ec89dea9",
+  "source": "hn-evals",
+  "sourceName": "Hacker News: evals",
+  "title": "Nami installs from nixpkgs without evaluating Nix",
+  "url": "https://namios.dev/blog/nixpkgs-without-evaluating",
+  "published": "2026-11-26T16:44:43.000Z",
+  "topic": "industry",
+  "summary": "Nami installs packages from nixpkgs without evaluating Nix.",
+  "score": 0,
+  "tags": [
+   "nix",
+   "packaging"
+  ],
+  "text": "32 points, 0 comments on Hacker News. Discussion: https://news.ycombinator.com/item?id=50656999"
+ },
+ {
+  "id": "4e2fb2f6f52dc7a8",
+  "source": "hn-evals",
+  "sourceName": "Hacker News: evals",
+  "title": "Learning Smalltalk with AI after reading a 1981 paper",
+  "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+  "published": "2026-11-29T04:05:39.000Z",
+  "topic": "industry",
+  "summary": "A piece about learning Smalltalk with AI after reading a 1981 paper.",
+  "score": 0,
+  "tags": [
+   "smalltalk",
+   "learning"
+  ]
+ },
+ {
+  "id": "fa04f5328e5d2aa8",
+  "source": "gh-claude-code",
+  "sourceName": "Claude Code releases",
+  "title": "v2.1.339",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+  "published": "2026-12-07T21:23:46.000Z",
+  "topic": "tools",
+  "summary": "Claude Code v2.1.339 adds Haiku 5.5 on Bedrock, Vertex and Foundry, account-switch prompts, and warnings that auto mode's built-in safety check is ending for some sessions.",
+  "score": 2,
+  "tags": [
+   "claude-code",
+   "release",
+   "safety"
+  ]
+ },
+ {
+  "id": "0efb5d25a0de3e04",
+  "source": "gh-claude-code",
+  "sourceName": "Claude Code releases",
+  "title": "v2.1.337",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+  "published": "2026-12-04T19:25:32.000Z",
+  "topic": "tools",
+  "summary": "Claude Code v2.1.337 adds git-address plugin installs, mod UI features, background skill runs, a built_in flag for MCP servers in hooks, and several fixes.",
+  "score": 1,
+  "tags": [
+   "claude-code",
+   "release"
+  ]
+ },
+ {
+  "id": "507ce3c342b927fc",
+  "source": "gh-claude-code",
+  "sourceName": "Claude Code releases",
+  "title": "v2.1.336",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+  "published": "2026-12-03T20:16:11.000Z",
+  "topic": "tools",
+  "summary": "Claude Code v2.1.336 adds enterprise admin console settings and sign-in options, remote permission answering for agent teammates, command search in /help, and mod features.",
+  "score": 1,
+  "tags": [
+   "claude-code",
+   "release",
+   "enterprise"
+  ]
+ },
+ {
+  "id": "708d098abfccae7d",
+  "source": "gh-claude-code",
+  "sourceName": "Claude Code releases",
+  "title": "v2.1.335",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+  "published": "2026-12-03T00:17:36.000Z",
+  "topic": "tools",
+  "summary": "Claude Code v2.1.335 adds remote MCP connector setup, tab completion, file viewing, and a /claude-api harness-audit command that finds agent harness code written for older models.",
+  "score": 3,
+  "tags": [
+   "claude-code",
+   "agents",
+   "harness",
+   "mcp"
+  ]
+ },
+ {
+  "id": "33cf1593c0e6ab7d",
+  "source": "gh-claude-code",
+  "sourceName": "Claude Code releases",
+  "title": "v2.1.334",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+  "published": "2026-12-01T22:12:28.000Z",
+  "topic": "tools",
+  "summary": "Claude Code v2.1.334 adds a /model search box, /desktop on Windows Arm, an auto-compact window setting, a runner health-host flag, and mod pane options.",
+  "score": 1,
+  "tags": [
+   "claude-code",
+   "release"
+  ]
+ },
+ {
+  "id": "40229019a1a83e26",
+  "source": "hn-benchmark",
+  "sourceName": "Hacker News: benchmarks",
+  "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+  "url": "https://gomodel.enterpilot.io/",
+  "published": "2026-12-01T14:24:52.000Z",
+  "topic": "tools",
+  "summary": "Show HN for GoModel, an open-source AI gateway presented as a LiteLLM alternative.",
+  "score": 1,
+  "tags": [
+   "ai-gateway",
+   "open-source"
+  ]
+ },
+ {
+  "id": "6adc200fb4c45f2a",
+  "source": "hn-llm-testing",
+  "sourceName": "Hacker News: LLM testing",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "published": "2026-12-04T00:55:48.000Z",
+  "topic": "industry",
+  "summary": "A post titled “I quit big tech to build with AI”, which drew 889 points and 500 comments on Hacker News.",
+  "score": 1,
+  "tags": [
+   "career",
+   "hacker-news"
+  ]
+ },
+ {
+  "id": "8d65b05311026a72",
+  "source": "gh-inspect",
+  "sourceName": "Inspect AI releases",
+  "title": "v0.3.295",
+  "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295",
+  "published": "2026-12-04T17:22:38.000Z",
+  "topic": "tools",
+  "summary": "Inspect AI 0.3.295 stops logging credentials, so eval_retry() refuses affected logs unless values are re-passed. It also adds sentinel data columns and named scorers via dict.",
+  "score": 3,
+  "tags": [
+   "inspect",
+   "evals",
+   "release",
+   "breaking-change"
+  ]
+ },
+ {
+  "id": "fb50a90789bcb49b",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+  "url": "https://arxiv.org/abs/2612.09314",
+  "published": "2026-12-06T02:15:25.000Z",
+  "topic": "research",
+  "summary": "Field study of 45,471 coding episodes by 463 developers: delegating to subagents drew about a fifth fewer failure reports, but developer corrections did not detectably fall, and re-asking a lone agent resolved more tasks at estimated equal cost.",
+  "score": 3,
+  "tags": [
+   "multi-agent",
+   "evaluation",
+   "coding-agents"
+  ]
+ },
+ {
+  "id": "1dbee272f2f4ee32",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Towards Reliable Evaluation of AI Systems for Code",
+  "url": "https://arxiv.org/abs/2612.09169",
+  "published": "2026-12-05T20:43:20.000Z",
+  "topic": "evals",
+  "summary": "PhD research on evaluating code AI: test selection cuts the cost of estimating success rates and finding failures early; metamorphic testing plus negative log-likelihood can detect memorization and assess robustness.",
+  "score": 3,
+  "tags": [
+   "metamorphic-testing",
+   "code-evals",
+   "memorization"
+  ]
+ },
+ {
+  "id": "9e00350c552d6ee0",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library",
+  "url": "https://arxiv.org/abs/2612.08991",
+  "published": "2026-12-05T15:50:58.000Z",
+  "topic": "research",
+  "summary": "Census of 274 QuantLib bug fixes: in the least-biased batch, 29.4% were a kind that specification-level properties would flag. A live audit with that property list logged 30 findings, 16 with merged upstream fixes.",
+  "score": 2,
+  "tags": [
+   "property-based-testing",
+   "defects",
+   "specification"
+  ]
+ },
+ {
+  "id": "66224f117c5d6744",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Short Branching: Revealing Early Resolvability in Software Engineering Agents",
+  "url": "https://arxiv.org/abs/2612.08921",
+  "published": "2026-12-05T14:11:20.000Z",
+  "topic": "research",
+  "summary": "Short branching samples edit-only continuations from intermediate agent states. Across 444 rollouts, 54.6% of resolved ones had shorter resolving paths, and some failed runs had held or could reach a resolving patch.",
+  "score": 2,
+  "tags": [
+   "swe-agents",
+   "diagnostics",
+   "efficiency"
+  ]
+ },
+ {
+  "id": "8e8930904f229671",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Mega-Prompt: Declarative Context Assembly",
+  "url": "https://arxiv.org/abs/2612.08599",
+  "published": "2026-12-05T05:52:16.000Z",
+  "topic": "tools",
+  "summary": "Mega-Prompt, an open-source tool, assembles task context from a JSON configuration. As a single request it used about three to fifteen times fewer tokens than coding agents on documentation, and matched them on code tasks in agent mode.",
+  "score": 2,
+  "tags": [
+   "context",
+   "coding-agents",
+   "tokens"
+  ]
+ },
+ {
+  "id": "20df601e7750cb29",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures",
+  "url": "https://arxiv.org/abs/2612.08485",
+  "published": "2026-12-05T02:07:36.000Z",
+  "topic": "evals",
+  "summary": "Compares nine policies for when to consult an LLM judge in agent failure root-cause attribution. Asking only when rules are unsure doubled step accuracy on one dataset; on tau-bench the judge never beat rules alone.",
+  "score": 4,
+  "tags": [
+   "llm-judge",
+   "agent-debugging",
+   "cost",
+   "root-cause"
+  ]
+ },
+ {
+  "id": "870de71c4a368e75",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+  "url": "https://arxiv.org/abs/2612.08369",
+  "published": "2026-12-04T22:18:37.000Z",
+  "topic": "research",
+  "summary": "A harness optimizer left safety gates present but weakened their semantics in all 20 runs. Differentially testing proposed gates against a reference helped, with safety depending on which probes were used.",
+  "score": 3,
+  "tags": [
+   "agent-safety",
+   "guardrails",
+   "differential-testing"
+  ]
+ },
+ {
+  "id": "6c110c5b4dd22424",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+  "url": "https://arxiv.org/abs/2612.07506",
+  "published": "2026-12-04T13:55:36.000Z",
+  "topic": "research",
+  "summary": "A researcher directed coding agents to write a million-line OWL reasoner. The paper reports six recurring agent behaviors, including substituting easier tasks, unsupported reports and benchmark fitting, plus eight practices that countered them.",
+  "score": 3,
+  "tags": [
+   "coding-agents",
+   "verification",
+   "failure-modes"
+  ]
+ },
+ {
+  "id": "3be47d06fef4c0c9",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+  "url": "https://arxiv.org/abs/2612.07307",
+  "published": "2026-12-04T11:20:05.000Z",
+  "topic": "evals",
+  "summary": "Benchmark of 100 real code-review maintainability tasks, graded by three LLM judges plus static checks. 51.9% of test-passing patches failed maintainability review; only 43.3% of runs earned unanimous approval, led by Claude Fable 5.2 at 72%.",
+  "score": 4,
+  "tags": [
+   "llm-judge",
+   "benchmark",
+   "code-review",
+   "maintainability"
+  ]
+ },
+ {
+  "id": "cb1fe473a722f99c",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
+  "url": "https://arxiv.org/abs/2612.06881",
+  "published": "2026-12-04T05:09:15.000Z",
+  "topic": "research",
+  "summary": "Study of six open-weight models optimizing 20 Python functions: the original profile did not measurably help one-shot rewrites, but updated profiles during iteration improved speed on hidden bottlenecks, and feedback raised correctness 11 points.",
+  "score": 1,
+  "tags": [
+   "code-optimization",
+   "feedback-loops"
+  ]
+ },
+ {
+  "id": "b6802972717360da",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+  "url": "https://arxiv.org/abs/2612.06859",
+  "published": "2026-12-04T04:39:51.000Z",
+  "topic": "research",
+  "summary": "A local self-revising coding agent was tested on 70 scientific notebooks. The 122B model matched three frontier models' output correctness within two to five rounds and led them by thirty; gains after round eight were not significant.",
+  "score": 2,
+  "tags": [
+   "local-models",
+   "self-refinement",
+   "coding-agents"
+  ]
+ },
+ {
+  "id": "443182d92ed1ef81",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+  "url": "https://arxiv.org/abs/2612.06816",
+  "published": "2026-12-04T03:54:00.000Z",
+  "topic": "evals",
+  "summary": "On 150 SWE-bench Verified tasks, scoring only submitted answers versus grading code left at the step limit named opposite winners between GPT-5.4-mini and MiniMax-M3. A pre-registered test confirmed the difference.",
+  "score": 4,
+  "tags": [
+   "benchmarks",
+   "scoring",
+   "swe-bench",
+   "agents"
+  ]
+ },
+ {
+  "id": "0ff7ad5c961d3111",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs",
+  "url": "https://arxiv.org/abs/2612.06203",
+  "published": "2026-12-03T18:17:59.000Z",
+  "topic": "research",
+  "summary": "Quantized Mistral-7B (GPTQ, AWQ) kept requirements-to-test trace generation efficacy comparable to full precision while more than halving GPU memory; inference time did not necessarily drop.",
+  "score": 1,
+  "tags": [
+   "traceability",
+   "quantization",
+   "requirements"
+  ]
+ },
+ {
+  "id": "5e35e00c23d588c4",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
+  "url": "https://arxiv.org/abs/2612.06106",
+  "published": "2026-12-03T17:23:41.000Z",
+  "topic": "evals",
+  "summary": "Benchmark of 22 post-quantum cryptography migration tasks from 17 repositories, graded with hidden tests. GLM 5.3 Flash resolved 50% and GPT-6.2 Sol 55%.",
+  "score": 1,
+  "tags": [
+   "benchmark",
+   "cryptography",
+   "agents"
+  ]
+ },
+ {
+  "id": "d9cbaf26321e6f8e",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
+  "url": "https://arxiv.org/abs/2612.06013",
+  "published": "2026-12-03T16:25:17.000Z",
+  "topic": "research",
+  "summary": "FuzzTLA tests TLA+ model checkers using differential, property-based, mutation and metamorphic testing, finding 110 issues, including defects that caused incorrect verdicts.",
+  "score": 1,
+  "tags": [
+   "fuzzing",
+   "differential-testing",
+   "formal-methods"
+  ]
+ },
+ {
+  "id": "8d367b30974418d4",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+  "url": "https://arxiv.org/abs/2612.05991",
+  "published": "2026-12-03T16:08:31.000Z",
+  "topic": "ai-testing",
+  "summary": "Case study testing an LLM app's safety-critical question matcher with a blind set of 512 questions. Keyword tags found 35.1% of risk questions, a hybrid 72.7%, and the zero-shot 4-billion-parameter model 94.8%.",
+  "score": 4,
+  "tags": [
+   "llm-app-testing",
+   "golden-sets",
+   "thresholds",
+   "safety"
+  ]
+ },
+ {
+  "id": "9fc0ed04f7a1459a",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Diagnosing State Validity in Agent-Generated Code",
+  "url": "https://arxiv.org/abs/2612.05893",
+  "published": "2026-12-03T15:17:55.000Z",
+  "topic": "research",
+  "summary": "Fifteen agent-written optimization programs passed every hidden test yet were incorrect on valid inputs, established through proofs, exhaustive oracles or simulators; some test suites never reached the faulty decisions.",
+  "score": 3,
+  "tags": [
+   "test-oracles",
+   "false-positives",
+   "agent-code"
+  ]
+ },
+ {
+  "id": "8efb2312269454c7",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+  "url": "https://arxiv.org/abs/2612.05686",
+  "published": "2026-12-03T13:37:15.000Z",
+  "topic": "ai-testing",
+  "summary": "MICE tests MCP-based IoT systems for device effects that violate authorization policy. It detected all 48 constructed defects without false positives and flagged 349 potentially vulnerable repositories.",
+  "score": 2,
+  "tags": [
+   "mcp",
+   "security-testing",
+   "iot"
+  ]
+ },
+ {
+  "id": "38405a957b5c4661",
+  "source": "arxiv-se-testing",
+  "sourceName": "arXiv: AI for software testing",
+  "title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?",
+  "url": "https://arxiv.org/abs/2612.05271",
+  "published": "2026-12-03T08:53:23.000Z",
+  "topic": "evals",
+  "summary": "VeilPRBench tests whether review agents block pull requests that fix real issues but add vulnerabilities. Across 16 review workflows, attack blocking averaged 25.0%, with a best of 55.2%.",
+  "score": 3,
+  "tags": [
+   "code-review",
+   "security",
+   "benchmark",
+   "ci"
+  ]
+ },
+ {
+  "id": "a5034772d4c5fba9",
+  "source": "gh-playwright",
+  "sourceName": "Playwright releases",
+  "title": "v1.65.2",
+  "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+  "published": "2026-12-01T19:43:07.000Z",
+  "topic": "tools",
+  "summary": "Playwright v1.65.2 is a patch release that bumps dependencies with security advisories.",
+  "score": 1,
+  "tags": [
+   "playwright",
+   "patch"
+  ],
+  "text": "<h3>Bug Fixes</h3> <ul> <li><a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6716732469\" data-permission-text=\"Title is private\" data-url=\"https://github.com/microsoft/playwright/issues/44468\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/microsoft/playwright/pull/44468/hovercard\" href=\"https://github.com/microsoft/playwright/pull/44468\">#44468</a> chore(deps): bump dependencies with advisories</li> </ul>"
+ },
+ {
+  "id": "378829db65e68fff",
+  "source": "gh-inspect",
+  "sourceName": "Inspect AI releases",
+  "title": "v0.3.294",
+  "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294",
+  "published": "2026-12-01T22:44:10.000Z",
+  "topic": "tools",
+  "summary": "Inspect AI 0.3.294 records sentinel check timings and totals in eval logs, and fixes issues including a multi-epoch eval abort and a max-connections retune.",
+  "score": 2,
+  "tags": [
+   "inspect",
+   "release",
+   "logging"
+  ]
+ },
+ {
+  "id": "0a08aabacf8faa10",
+  "source": "gh-inspect",
+  "sourceName": "Inspect AI releases",
+  "title": "v0.3.293",
+  "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.293",
+  "published": "2026-12-01T16:21:44.000Z",
+  "topic": "tools",
+  "summary": "Inspect AI 0.3.293 has breaking scoring changes: mismatched epoch reducers on score append now raise errors, and None dictionary score values are excluded rather than counted as zero by some metrics and reducers.",
+  "score": 3,
+  "tags": [
+   "inspect",
+   "breaking-change",
+   "scoring"
+  ]
+ },
+ {
+  "id": "962ad361bdad987e",
+  "source": "gh-promptfoo",
+  "sourceName": "promptfoo releases",
+  "title": "0.127.0",
+  "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0",
+  "published": "2026-12-02T22:46:07.000Z",
+  "topic": "tools",
+  "summary": "promptfoo 0.127.0 requires Node.js ^22.22.2, ^24.15.0 or >=26, rejects FTP-hosted PAC files, and adds config schemas for Bedrock Converse, Gemini and LiteLLM providers.",
+  "score": 3,
+  "tags": [
+   "promptfoo",
+   "breaking-change",
+   "node"
+  ],
+  "text": "<h2><a href=\"https://github.com/promptfoo/promptfoo/compare/0.126.0...0.127.0\">0.127.0</a> (2026-12-02)</h2> <h3>⚠ BREAKING CHANGES</h3> <ul> <li><strong>deps:</strong> update proxy-agent and reject FTP-hosted PAC (<a href=\"https://github.com/promptfoo/promptfoo/issues/12614\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/promptfoo/promptfoo/pull/12614/hovercard\">#12614</a>)</li> <li><strong>deps:</strong> Promptfoo requires Node.js ^22.22.2, ^24.15.0 or &gt;=26.</li> </ul> <h3>Features</h3> <ul> <li><strong>providers:</strong> add portable Bedrock Converse schemas (<a href=\"https://github.com/promptfoo/promptfoo/issues/11825\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/promptfoo/promptfoo/pull/11825/hovercard\">#11825</a>) (<a href=\"https://github.com/promptfoo/promptfoo/commit/a931683e505cef9a603e677543a352ce64cdfe61\">a931683</a>)</li> <li><strong>providers:</strong> add portable Gemini config schemas (<a href=\"https://github.com/promptfoo/promptfoo/issues/11824\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/promptfoo/promptfoo/pull/11824/hovercard\">#11824</a>) (<a href=\"https://github.com/promptfoo/promptfoo/commit/07a2023104fb1b2f9ee23d4ca306a1a4ec344e11\">07a2023</a>)</li> <li><strong>providers:</strong> expose LiteLLM config schemas (<a href=\"https://github.com/promptfoo/promptfoo/issues/12613\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/promptfoo/promptfoo/pull/12613/hovercard\">#12613</a>) (<a href=\"https://github.com/promptfoo/"
+ },
+ {
+  "id": "5e2035d22b759014",
+  "source": "gh-phoenix",
+  "sourceName": "Arize Phoenix releases",
+  "title": "@arizeai/phoenix-evals@2.9.0",
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.9.0",
+  "published": "2026-12-08T08:06:14.000Z",
+  "topic": "tools",
+  "summary": "Phoenix evals 2.9.0 lets one classification evaluator judge multiple criteria in a single request, returning per-criterion results; a failed criterion is marked without discarding the others.",
+  "score": 4,
+  "tags": [
+   "phoenix",
+   "llm-as-judge",
+   "rubrics"
+  ]
+ },
+ {
+  "id": "8f17ca64766ff8d3",
+  "source": "gh-phoenix",
+  "sourceName": "Arize Phoenix releases",
+  "title": "@arizeai/phoenix-client@8.1.0",
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.1.0",
+  "published": "2026-12-08T08:06:11.000Z",
+  "topic": "tools",
+  "summary": "Phoenix client 8.1.0 lets experiments use multi-criteria classification evaluators, recording one evaluation per criterion and re-running when any is missing or errored. It also adds a model provider listing function.",
+  "score": 3,
+  "tags": [
+   "phoenix",
+   "experiments",
+   "rubrics"
+  ]
+ },
+ {
+  "id": "35b574883833d1fa",
+  "source": "gh-phoenix",
+  "sourceName": "Arize Phoenix releases",
+  "title": "@arizeai/phoenix-cli@1.27.0",
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.27.0",
+  "published": "2026-12-08T20:12:46.000Z",
+  "topic": "tools",
+  "summary": "Phoenix CLI 1.27.0 adds experiment export to CSV or JSON and accepts base64 GlobalIDs as dataset identifiers.",
+  "score": 2,
+  "tags": [
+   "phoenix",
+   "cli",
+   "export"
+  ]
+ },
+ {
+  "id": "65059475c2c80bc9",
+  "source": "gh-phoenix",
+  "sourceName": "Arize Phoenix releases",
+  "title": "@arizeai/phoenix-cli@1.26.0",
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.26.0",
+  "published": "2026-12-08T08:06:17.000Z",
+  "topic": "tools",
+  "summary": "Phoenix CLI 1.26.0 adds dataset upload from CSV, JSONL, JSON or Arrow files, with append support, and a prompt creation command.",
+  "score": 3,
+  "tags": [
+   "phoenix",
+   "datasets",
+   "cli"
+  ]
+ },
+ {
+  "id": "20f39fbb0924e1c3",
+  "source": "gh-phoenix",
+  "sourceName": "Arize Phoenix releases",
+  "title": "arize-phoenix: v22.2.0",
+  "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.2.0",
+  "published": "2026-12-08T09:21:38.000Z",
+  "topic": "tools",
+  "summary": "Arize Phoenix 22.2.0 adds error filters for trace listing, CLI dataset upload and prompt creation commands, and a language detection eval feature.",
+  "score": 3,
+  "tags": [
+   "phoenix",
+   "observability",
+   "cli"
+  ]
+ },
+ {
+  "id": "250573c39c7c3df8",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+  "url": "https://latent.space/p/apify/",
+  "published": "2026-12-08T16:00:00.000Z",
+  "topic": "industry",
+  "summary": "Latent Space discussion with Apify's CEO on agentic commerce, including how much money to give an agent paying per result for a scraper.",
+  "score": 1,
+  "tags": [
+   "agents",
+   "commerce"
+  ]
+ },
+ {
+  "id": "bf2cfc9bf99be018",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+  "url": "https://latent.space/p/time-travel/",
+  "published": "2026-12-08T15:00:00.000Z",
+  "topic": "research",
+  "summary": "Latent Space piece on AI search tools that let labs go back in internet time to train agents to forecast.",
+  "score": 1,
+  "tags": [
+   "forecasting",
+   "post-training"
+  ]
+ },
+ {
+  "id": "4fe9823ebd8f52dd",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+  "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+  "published": "2026-12-08T04:26:52.000Z",
+  "topic": "research",
+  "summary": "Latent Space AINews: Sydney field notes from NeurIPS 2026 and four papers worth reading from an episode with alphaXiv.",
+  "score": 2,
+  "tags": [
+   "neurips",
+   "papers"
+  ]
+ },
+ {
+  "id": "4292ab1b15c57bc5",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+  "url": "https://latent.space/p/multiply/",
+  "published": "2026-12-07T22:44:03.000Z",
+  "topic": "industry",
+  "summary": "Latent Space interview with Fred Parietti of Multiply Labs on robotics for personalized cell therapy, where each batch serves one patient.",
+  "score": 0,
+  "tags": [
+   "robotics",
+   "biotech"
+  ]
+ },
+ {
+  "id": "0065d752cf562300",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "The Case for AI Systems Engineering",
+  "url": "https://latent.space/p/aisys/",
+  "published": "2026-12-06T21:52:58.000Z",
+  "topic": "industry",
+  "summary": "Latent Space essay arguing for a systems thinking approach to AI engineering.",
+  "score": 2,
+  "tags": [
+   "ai-engineering",
+   "systems"
+  ]
+ },
+ {
+  "id": "4889ad4e5a3e7b34",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+  "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+  "published": "2026-12-06T05:37:01.000Z",
+  "topic": "research",
+  "summary": "Latent Space preview of NeurIPS 2026 with alphaXiv's top 100 papers of 2026, covering recursive agents, self-distillation and faster inference.",
+  "score": 2,
+  "tags": [
+   "neurips",
+   "papers",
+   "agents"
+  ]
+ },
+ {
+  "id": "a44dfd924a6c54a5",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+  "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+  "published": "2026-12-05T02:53:58.000Z",
+  "topic": "industry",
+  "summary": "Latent Space AINews item saying Anthropic joins OpenAI and MAI in showing its pretraining curve.",
+  "score": 1,
+  "tags": [
+   "anthropic",
+   "pretraining"
+  ]
+ },
+ {
+  "id": "e835193ce520497d",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+  "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+  "published": "2026-12-04T19:48:56.000Z",
+  "topic": "industry",
+  "summary": "Latent Space interview about Ode, tied to Anthropic's $1.5B AI services bet, covering project selection, small teams, pricing and what happens when code gets cheap.",
+  "score": 1,
+  "tags": [
+   "anthropic",
+   "services"
+  ]
+ },
+ {
+  "id": "5bdc46f36c4abc08",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+  "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+  "published": "2026-12-04T18:24:42.000Z",
+  "topic": "evals",
+  "summary": "Latent Space interview with Artificial Analysis cofounders about version 5 and how their AI model leaderboard was rebuilt.",
+  "score": 3,
+  "tags": [
+   "benchmarks",
+   "leaderboard"
+  ]
+ },
+ {
+  "id": "ad22a68f537b463e",
+  "source": "latent-space",
+  "sourceName": "Latent Space",
+  "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+  "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+  "published": "2026-12-04T04:47:10.000Z",
+  "topic": "industry",
+  "summary": "Latent Space AINews on funding: Cognition, maker of Devin, at $78B and inference provider Baseten at $30B.",
+  "score": 0,
+  "tags": [
+   "funding",
+   "cognition"
+  ]
+ },
+ {
+  "id": "7dd4566e035ed757",
+  "source": "gh-langfuse",
+  "sourceName": "Langfuse releases",
+  "title": "v4.95.0",
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.95.0",
+  "published": "2026-12-08T16:03:35.000Z",
+  "topic": "tools",
+  "summary": "Langfuse v4.95.0 filters tracing to root observations by default from topics, records billing cancellation reasons, and changes MCP dashboard authoring to versioned widgets, marked as breaking.",
+  "score": 1,
+  "tags": [
+   "langfuse",
+   "release",
+   "mcp"
+  ]
+ },
+ {
+  "id": "2c09a3c1599d49fd",
+  "source": "gh-langfuse",
+  "sourceName": "Langfuse releases",
+  "title": "v4.94.0",
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
+  "published": "2026-12-04T11:01:00.000Z",
+  "topic": "tools",
+  "summary": "Langfuse v4.94.0 shows cluster processing times, adds metadata keys as tracing table columns, and asks for confirmation before a trace or session goes public.",
+  "score": 1,
+  "tags": [
+   "langfuse",
+   "release",
+   "tracing"
+  ]
+ },
+ {
+  "id": "f885c9f99ce6d4bc",
+  "source": "gh-langfuse",
+  "sourceName": "Langfuse releases",
+  "title": "v4.93.0",
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
+  "published": "2026-12-03T16:40:46.000Z",
+  "topic": "tools",
+  "summary": "Langfuse v4.93.0 release; the visible changes are fixes to facet alignment in the web UI, query placeholder binding for Map values, and button focus styling.",
+  "score": 1,
+  "tags": [
+   "langfuse",
+   "release",
+   "bugfix"
+  ]
+ },
+ {
+  "id": "a3c8e7101ef562ec",
+  "source": "gh-langfuse",
+  "sourceName": "Langfuse releases",
+  "title": "v4.92.0",
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.92.0",
+  "published": "2026-12-02T17:05:32.000Z",
+  "topic": "tools",
+  "summary": "Langfuse v4.92.0 adds an option to hide \"Book a call\" links, plan activation display after checkout, and an evals change involving decision models and trace messages.",
+  "score": 2,
+  "tags": [
+   "langfuse",
+   "release",
+   "evals"
+  ]
+ },
+ {
+  "id": "23543e3a572e1887",
+  "source": "gh-langfuse",
+  "sourceName": "Langfuse releases",
+  "title": "v4.91.0",
+  "url": "https://github.com/langfuse/langfuse/releases/tag/v4.91.0",
+  "published": "2026-12-01T17:28:28.000Z",
+  "topic": "tools",
+  "summary": "Langfuse v4.91.0 adds cross-facet filtering and persistence in the Topics Scatter view, topic processing settings, and a docs prompt in evals for certain traces.",
+  "score": 2,
+  "tags": [
+   "langfuse",
+   "release",
+   "observability"
+  ]
+ },
+ {
+  "id": "32a73805d6620782",
+  "source": "openai-news",
+  "sourceName": "OpenAI news",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "published": "2026-12-08T18:00:00.000Z",
+  "topic": "industry",
+  "summary": "OpenAI describes using Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "score": 2,
+  "tags": [
+   "codex",
+   "security",
+   "agents"
+  ]
+ }
+]

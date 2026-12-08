@@ -1,0 +1,219 @@
+{
+  "lookbackDays": 14,
+  "sources": [
+    {
+      "id": "gh-claude-code",
+      "name": "Claude Code releases",
+      "kind": "atom",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "kind": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "max": 40
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "kind": "atom",
+      "url": "https://hamel.dev/index.xml",
+      "max": 10
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "kind": "atom",
+      "url": "https://eugeneyan.com/rss/",
+      "max": 10
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face blog",
+      "kind": "atom",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "max": 25
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI news",
+      "kind": "atom",
+      "url": "https://openai.com/news/rss.xml",
+      "max": 25
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI blog",
+      "kind": "atom",
+      "url": "https://blog.google/technology/ai/rss/",
+      "max": 20
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "kind": "atom",
+      "url": "https://www.latent.space/feed",
+      "max": 10
+    },
+    {
+      "id": "mollick",
+      "name": "One Useful Thing (Ethan Mollick)",
+      "kind": "atom",
+      "url": "https://www.oneusefulthing.org/feed",
+      "max": 10
+    },
+    {
+      "id": "importai",
+      "name": "Import AI",
+      "kind": "atom",
+      "url": "https://importai.substack.com/feed",
+      "max": 10
+    },
+    {
+      "id": "pragmatic",
+      "name": "The Pragmatic Engineer",
+      "kind": "atom",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "max": 15
+    },
+    {
+      "id": "charity",
+      "name": "Charity Majors",
+      "kind": "atom",
+      "url": "https://charity.wtf/feed/",
+      "max": 10
+    },
+    {
+      "id": "fowler",
+      "name": "Martin Fowler",
+      "kind": "atom",
+      "url": "https://martinfowler.com/feed.atom",
+      "max": 15
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub blog",
+      "kind": "atom",
+      "url": "https://github.blog/feed/",
+      "max": 20
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub changelog",
+      "kind": "atom",
+      "url": "https://github.blog/changelog/feed/",
+      "max": 30
+    },
+    {
+      "id": "so-blog",
+      "name": "Stack Overflow blog",
+      "kind": "atom",
+      "url": "https://stackoverflow.blog/feed/",
+      "max": 15
+    },
+    {
+      "id": "infoq-ai",
+      "name": "InfoQ AI/ML",
+      "kind": "atom",
+      "url": "https://feed.infoq.com/ai-ml-data-eng/",
+      "max": 20
+    },
+    {
+      "id": "gh-codex",
+      "name": "OpenAI Codex releases",
+      "kind": "atom",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "hn-ai-coding",
+      "name": "Hacker News: AI coding",
+      "kind": "hn",
+      "query": "AI coding",
+      "minPoints": 40,
+      "max": 15
+    },
+    {
+      "id": "hn-claude-code",
+      "name": "Hacker News: Claude Code",
+      "kind": "hn",
+      "query": "Claude Code",
+      "minPoints": 40,
+      "max": 10
+    },
+    {
+      "id": "arxiv-dev-productivity",
+      "name": "arXiv: AI and developer productivity",
+      "kind": "arxiv",
+      "query": "cat:cs.SE AND (abs:LLM OR abs:\"AI assistant\" OR abs:Copilot OR abs:agent) AND (abs:productivity OR abs:developers OR abs:\"field study\")",
+      "max": 20
+    },
+    {
+      "id": "gh-anthropic-sdk-py",
+      "name": "Anthropic Python SDK releases",
+      "kind": "atom",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "gh-openai-sdk-py",
+      "name": "OpenAI Python SDK releases",
+      "kind": "atom",
+      "url": "https://github.com/openai/openai-python/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "gh-mcp-spec",
+      "name": "MCP spec releases",
+      "kind": "atom",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "gh-ollama",
+      "name": "Ollama releases",
+      "kind": "atom",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "gh-vllm",
+      "name": "vLLM releases",
+      "kind": "atom",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "max": 5
+    },
+    {
+      "id": "chip-huyen",
+      "name": "Chip Huyen",
+      "kind": "atom",
+      "url": "https://huyenchip.com/feed.xml",
+      "max": 10
+    },
+    {
+      "id": "hn-mcp",
+      "name": "Hacker News: MCP",
+      "kind": "hn",
+      "query": "MCP",
+      "minPoints": 40,
+      "max": 15
+    },
+    {
+      "id": "hn-agents",
+      "name": "Hacker News: LLM agents",
+      "kind": "hn",
+      "query": "agents",
+      "minPoints": 60,
+      "max": 15
+    },
+    {
+      "id": "arxiv-code-agents",
+      "name": "arXiv: coding agents",
+      "kind": "arxiv",
+      "query": "cat:cs.SE AND (abs:\"coding agent\" OR abs:\"code generation\" OR abs:\"SWE-bench\" OR abs:\"software engineering agent\")",
+      "max": 20
+    }
+  ]
+}

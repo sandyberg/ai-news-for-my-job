@@ -1,0 +1,16 @@
+# AI News for My Job evals: the "enrich" prompt. Run: npm run eval
+# Uses the pipeline's own prompt and Claude call (scripts/llm.mjs) on your Claude Code login: no API key.
+description: AI News for My Job - enrich
+prompts:
+  - id: passthrough
+    raw: "{{items}}"
+providers:
+  - id: file://provider.mjs
+    label: enrich
+    config: { task: enrich }
+defaultTest:
+  options:
+    provider:
+      id: file://provider.mjs
+      config: { task: raw }
+tests: file://enrich-tests.json

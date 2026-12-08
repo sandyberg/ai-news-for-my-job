@@ -1,0 +1,47 @@
+{
+  "id": "sample-pm",
+  "title": "AI News for a PM (sample)",
+  "role": "Product manager shipping AI features in B2B SaaS (sample persona)",
+  "topics": [
+    {
+      "id": "launches",
+      "label": "Launches",
+      "desc": "model, platform and vendor launches that change what products can do"
+    },
+    {
+      "id": "patterns",
+      "label": "AI product patterns",
+      "desc": "how AI features are designed: assistants, agents, UX, guardrails, what works and fails"
+    },
+    {
+      "id": "users",
+      "label": "Users & adoption",
+      "desc": "evidence about how people use, trust and adopt AI features; user studies"
+    },
+    {
+      "id": "economics",
+      "label": "Pricing & cost",
+      "desc": "model prices, inference cost, how AI features are priced and packaged"
+    },
+    {
+      "id": "quality",
+      "label": "Shipping quality",
+      "desc": "evaluating AI features before launch: metrics, eval sets, red-teaming, launch criteria"
+    },
+    {
+      "id": "pm-craft",
+      "label": "PM craft",
+      "desc": "how product management work is changing with AI; strategy and everything else"
+    }
+  ],
+  "ask": {
+    "context": "a product manager shipping AI features in a B2B SaaS product",
+    "placeholder": "What's working in AI feature onboarding? Did any model prices drop?"
+  },
+  "filterPlaceholder": "Filter items: pricing, agents, adoption…",
+  "artifact": {
+    "slug": "a28cdeb9-a725-43bd-9419-d1afc90dc519",
+    "url": "https://claude.ai/artifact/M5CZFwjJmCyzvqfgnH8op4"
+  },
+  "daily": false
+}

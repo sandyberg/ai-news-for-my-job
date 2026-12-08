@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: scripts/install-daily.sh fills in the repo folder and installs it in ~/Library/LaunchAgents. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>local.ai-news-for-my-job.daily</string>
+  <key>ProgramArguments</key><array><string>/bin/zsh</string><string>__ROOT__/scripts/daily.sh</string></array>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>0</integer></dict>
+  <key>StandardOutPath</key><string>__ROOT__/data/logs/launchd.log</string>
+  <key>StandardErrorPath</key><string>__ROOT__/data/logs/launchd.log</string>
+</dict></plist>

@@ -1,0 +1,47 @@
+{
+  "id": "sample-engineer",
+  "title": "AI News for a Software Engineer (sample)",
+  "role": "Software engineer using AI coding tools and starting to build AI features (sample persona)",
+  "topics": [
+    {
+      "id": "tools",
+      "label": "Coding tools",
+      "desc": "AI coding tool releases and changes: Claude Code, Copilot, Codex, Cursor, IDE agents"
+    },
+    {
+      "id": "workflow",
+      "label": "Working with agents",
+      "desc": "hands-on practice with coding agents: workflows, prompting, context, review, testing, failures"
+    },
+    {
+      "id": "building",
+      "label": "Building with LLMs",
+      "desc": "model APIs and SDKs, tool use, MCP, agents, retrieval, evals and running LLM features in production"
+    },
+    {
+      "id": "models",
+      "label": "Models",
+      "desc": "model releases and their capabilities, pricing and limits for developers"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "desc": "papers and studies on coding agents, code generation and AI-assisted development"
+    },
+    {
+      "id": "industry",
+      "label": "Industry & career",
+      "desc": "companies, jobs, the engineering profession and everything else"
+    }
+  ],
+  "ask": {
+    "context": "a software engineer who uses AI coding tools and is starting to build AI features",
+    "placeholder": "What changed in Claude Code this week? Any good MCP server patterns?"
+  },
+  "filterPlaceholder": "Filter items: claude code, mcp, agents…",
+  "artifact": {
+    "slug": "8f3c579b-25a3-4349-ac34-4aaf6986b5a8",
+    "url": "https://claude.ai/artifact/JgsGUDWWMjfHaDPcgpUPhy"
+  },
+  "daily": false
+}
