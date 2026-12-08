@@ -239,17 +239,21 @@ function bestVoice(){
   const v=speechSynthesis.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
   return v.find(x=>/premium|enhanced|natural/i.test(x.name))||v.find(x=>/samantha|ava|zoe|allison/i.test(x.name))||v.find(x=>x.default)||v[0]||null;
 }
-function speakFrom(k){
-  const parts=[brief.intro,...brief.segments.map(s=>s.text),brief.outro];
-  document.querySelectorAll("#bText li").forEach(li=>li.classList.toggle("now",+li.dataset.part===k));
-  if(k>=parts.length){stopBrief();return}
-  part=k;const u=new SpeechSynthesisUtterance(parts[k]);const v=bestVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";
-  u.onend=()=>{if(speaking&&!speechSynthesis.paused)speakFrom(k+1)};u.onerror=()=>{};
-  speechSynthesis.speak(u);
+// Queue every part up front: phones won't let a page start new speech from the background, so chaining
+// part-by-part stops at each paragraph once the screen is off. onstart only moves the highlight.
+function speakAll(){
+  const parts=[brief.intro,...brief.segments.map(s=>s.text),brief.outro],v=bestVoice();
+  const mark=k=>document.querySelectorAll("#bText li").forEach(li=>li.classList.toggle("now",+li.dataset.part===k));
+  parts.forEach((t,k)=>{
+    const u=new SpeechSynthesisUtterance(t);if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";
+    u.onstart=()=>{part=k;mark(k)};
+    if(k===parts.length-1)u.onend=()=>{if(speaking)stopBrief()};
+    speechSynthesis.speak(u);
+  });
 }
 function stopBrief(){speaking=false;speechSynthesis.cancel();$("bPlay").textContent="▶ Listen";$("bStop").hidden=true;document.querySelectorAll("#bText li.now").forEach(li=>li.classList.remove("now"))}
 $("bPlay").addEventListener("click",()=>{
-  if(!speaking){speaking=true;speechSynthesis.cancel();speakFrom(0);$("bPlay").textContent="❚❚ Pause";$("bStop").hidden=false;return}
+  if(!speaking){speaking=true;speechSynthesis.cancel();speakAll();$("bPlay").textContent="❚❚ Pause";$("bStop").hidden=false;return}
   if(speechSynthesis.paused){speechSynthesis.resume();$("bPlay").textContent="❚❚ Pause"}else{speechSynthesis.pause();$("bPlay").textContent="▶ Resume"}
 });
 $("bStop").addEventListener("click",stopBrief);
