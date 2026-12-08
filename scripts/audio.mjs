@@ -1,7 +1,8 @@
 // Daily audio briefing (opt-in per profile: "audio": { "voice": "Samantha", "rate": 185 } in profile.json).
 // 1. Claude writes a 3-5 minute spoken script from the day's top cards (prompts/audio.md), citing item ids.
 // 2. out/<id>/data/audio/<date>.json: the script, published with the page (the page speaks it with the phone's voice).
-// 3. macOS `say` renders it to data/<id>/audio/<date>.m4a and copies it to iCloud Drive/AI News for My Job/
+// 3. Kokoro (local open-weight voice model, scripts/setup-voice.sh) or, if not set up, macOS `say` renders it to
+//    data/<id>/audio/<date>.m4a and copies it to iCloud Drive/AI News for My Job/
 //    for listening with the screen locked. The audio file is never published (it can't be read before publishing).
 // Usage: node scripts/audio.mjs [date]
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync, copyFileSync } from "node:fs";
@@ -55,16 +56,27 @@ if (existsSync(keyPath) && readFileSync(keyPath, "utf8") === key && existsSync(o
 const text = [script.intro, ...script.segments.map((s) => s.text), script.outro].join("\n\n");
 writeFileSync(DATA + `audio/${date}.txt`, text);
 const m4a = DATA + `audio/${date}.m4a`;
+const ROOT = new URL("..", import.meta.url).pathname;
+const kokoro = ROOT + ".tts/bin/python", kokoroModel = ROOT + ".tts/models/kokoro-v1.0.onnx";
 try {
-  const voices = execFileSync("say", ["-v", "?"], { encoding: "utf8" });
-  const want = CONFIG.audio.voice || process.env.AI_NEWS_VOICE || "Samantha";
-  const voice = voices.split("\n").some((l) => l.startsWith(want + " ")) ? want : "Samantha";
-  if (voice !== want) console.log(`audio: voice "${want}" not installed, using Samantha`);
-  const aiff = DATA + `audio/${date}.aiff`;
-  execFileSync("say", ["-v", voice, "-r", String(CONFIG.audio.rate || 185), "-o", aiff, "-f", DATA + `audio/${date}.txt`]);
-  execFileSync("afconvert", ["-f", "m4af", "-d", "aac", aiff, m4a]);
-  unlinkSync(aiff);
-  console.log(`audio: ${m4a.replace(DATA, `data/${PROFILE}/`)} (${voice})`);
+  const wav = DATA + `audio/${date}.wav`;
+  let used;
+  if (CONFIG.audio.engine !== "say" && existsSync(kokoro) && existsSync(kokoroModel)) {
+    const voice = CONFIG.audio.kokoroVoice || "af_heart";
+    execFileSync(kokoro, [ROOT + "scripts/tts_kokoro.py", DATA + `audio/${date}.txt`, wav, voice, String(CONFIG.audio.speed || 1.0)], { stdio: ["ignore", "ignore", "pipe"] });
+    used = `Kokoro ${voice}`;
+  } else {
+    if (CONFIG.audio.engine !== "say") console.log("audio: Kokoro not set up (scripts/setup-voice.sh), using macOS say");
+    const voices = execFileSync("say", ["-v", "?"], { encoding: "utf8" });
+    const want = CONFIG.audio.voice || process.env.AI_NEWS_VOICE || "Samantha";
+    const voice = voices.split("\n").some((l) => l.startsWith(want + " ")) ? want : "Samantha";
+    if (voice !== want) console.log(`audio: voice "${want}" not installed, using Samantha`);
+    execFileSync("say", ["-v", voice, "-r", String(CONFIG.audio.rate || 185), "-o", wav, "--data-format=LEI16@24000", "-f", DATA + `audio/${date}.txt`]);
+    used = `macOS ${voice}`;
+  }
+  execFileSync("afconvert", ["-f", "m4af", "-d", "aac", wav, m4a]);
+  unlinkSync(wav);
+  console.log(`audio: ${m4a.replace(DATA, `data/${PROFILE}/`)} (${used})`);
 } catch (e) { console.log(`audio: no local audio file (${e.code === "ENOENT" ? "needs macOS say/afconvert" : e.message.split("\n")[0]})`); process.exit(0); }
 
 // Keep the last 7 locally and in iCloud Drive.

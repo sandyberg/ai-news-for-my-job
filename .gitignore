@@ -16,3 +16,4 @@ evals/enrich-tests.json
 evals/digest-tests.json
 evals/group-tests.json
 evals/audio-tests.json
+.tts/

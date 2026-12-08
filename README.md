@@ -48,11 +48,12 @@ PROFILE=<id> scripts/publish.sh     # publish changed files to your page
 scripts/install-daily.sh            # optional: run every profile with "daily": true at 7am
 ```
 
-**Audio briefing (optional):** add `"audio": { "voice": "Samantha", "rate": 185 }` to your `profile.json` and each
-refresh also writes a 3-5 minute spoken briefing of the day's top stories. The page gets a Listen button (your
-device's voice reads the script), and on macOS an .m4a is saved to iCloud Drive › AI News for My Job, which plays with
-the screen locked. Better voices: System Settings › Accessibility › Spoken Content › System voice › Manage Voices
-(for example "Ava (Premium)"), then set `"voice"` to its name.
+**Audio briefing (optional):** add `"audio": { "kokoroVoice": "af_heart" }` to your `profile.json` and each refresh
+also writes a 3-5 minute spoken briefing of the day's top stories. On macOS an .m4a is saved to iCloud Drive › AI News
+for My Job, which plays with the screen locked; the page also gets a Listen button that reads the script with your
+device's own voice. For a natural-sounding file, run `scripts/setup-voice.sh` once: it installs
+[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open-weight voice model that runs locally (~350 MB, needs
+`uv`). Without it, the macOS `say` voice is used. Other Kokoro voices: af_bella, am_michael, bm_george and more.
 
 After a week or so of voting on the page, `/ai-news-tune` compares your votes with the scores, suggests profile
 and source changes, keeps only the ones that measurably help, and turns your votes into eval labels.
