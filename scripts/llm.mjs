@@ -41,6 +41,16 @@ export const SCHEMAS = {
   },
 };
 
+SCHEMAS.audio = {
+  type: "object", required: ["intro", "segments", "outro"],
+  properties: {
+    intro: { type: "string" }, outro: { type: "string" },
+    segments: { type: "array", minItems: 1, maxItems: 7, items: {
+      type: "object", required: ["text", "item_ids"],
+      properties: { text: { type: "string" }, item_ids: { type: "array", items: { type: "string" }, minItems: 1 } } } },
+  },
+};
+
 export function systemPrompt(name) {
   // profile.md is personal and gitignored; a fresh clone falls back to the profile's public profile.example.md.
   const file = existsSync(PDIR + "profile.md") ? "profile.md" : "profile.example.md";

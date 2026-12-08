@@ -8,13 +8,15 @@
     "enrich": "node scripts/enrich.mjs",
     "digest": "node scripts/digest.mjs",
     "export": "node scripts/export.mjs",
-    "refresh": "node scripts/collect.mjs && node scripts/enrich.mjs && node scripts/group.mjs && node scripts/articles.mjs && node scripts/export.mjs",
+    "refresh": "node scripts/collect.mjs && node scripts/enrich.mjs && node scripts/group.mjs && node scripts/articles.mjs && node scripts/audio.mjs && node scripts/export.mjs",
     "eval:build": "node evals/build-tests.mjs",
     "eval": "node evals/build-tests.mjs && npx -y promptfoo@0.127.0 eval --no-cache -j 3 --no-progress-bar --no-table -c evals/enrich.yaml; npx -y promptfoo@0.127.0 eval --no-cache -j 3 --no-progress-bar --no-table -c evals/group.yaml",
     "eval:view": "npx -y promptfoo@0.127.0 view",
     "group": "node scripts/group.mjs",
     "articles": "node scripts/articles.mjs",
-    "eval:digest": "node evals/build-tests.mjs && npx -y promptfoo@0.127.0 eval --no-cache -j 3 --no-progress-bar --no-table -c evals/digest.yaml"
+    "eval:digest": "node evals/build-tests.mjs && npx -y promptfoo@0.127.0 eval --no-cache -j 3 --no-progress-bar --no-table -c evals/digest.yaml",
+    "audio": "node scripts/audio.mjs",
+    "eval:audio": "node evals/build-tests.mjs && npx -y promptfoo@0.127.0 eval --no-cache -j 3 --no-progress-bar --no-table -c evals/audio.yaml"
   },
   "dependencies": {
     "@mozilla/readability": "0.6.0",

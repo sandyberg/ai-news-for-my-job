@@ -91,3 +91,31 @@ return true;` });
   t.forEach((x) => x.assert.forEach((a) => { if (a.type === "javascript" && !a.value.startsWith("\n")) a.value = "\n" + a.value; }));
   writeFileSync(root + "evals/group-tests.json", JSON.stringify(t, null, 2));
 }
+
+// ---- audio: the spoken briefing script, built from the fixture day's top items (one card per item here).
+{
+  const cards = dayItems.filter((i) => i.score >= 3).sort((a, b) => b.score - a.score).slice(0, 8)
+    .map((i) => ({ title: i.title, summary: i.summary, score: i.score, item_ids: [i.id] }));
+  const ids = JSON.stringify(cards.flatMap((c) => c.item_ids));
+  const t = [{
+    description: `audio script from 2026-12-08 (${cards.length} cards)`,
+    vars: { items: JSON.stringify({ date: "Tuesday, December 8", cards }) },
+    assert: [
+      { type: "is-json" },
+      { type: "javascript", metric: "citations-valid", value: `
+const d=JSON.parse(output),ok=new Set(${ids});
+const bad=d.segments.flatMap(s=>s.item_ids).filter(x=>!ok.has(x));
+return bad.length?{pass:false,score:0,reason:"invented ids: "+bad.join(",")}:true;` },
+      { type: "javascript", metric: "length", value: `
+const d=JSON.parse(output),all=[d.intro,...d.segments.map(s=>s.text),d.outro].join(" ");
+const w=all.split(/\\s+/).filter(Boolean).length;
+if(w<250||w>800)return {pass:false,score:0,reason:w+" words (want 350-750)"};
+if(/https?:|\\*\\*|^\\s*[-#]|[0-9a-f]{16}/m.test(all))return {pass:false,score:0,reason:"URL, markdown or id in spoken text"};
+return true;` },
+      { type: "llm-rubric", metric: "grounded", value: `You are grading a spoken news briefing built from these INPUT cards:\n{{items}}\n\nEach segment cites item_ids. PASS only if every factual claim in each segment (names, numbers, what happened) is stated in or directly implied by the cited card's title or summary. Advice to the listener ("you could try...") is not a factual claim, and neither are statements about the listener themselves (their role, projects, goals): those come from their private profile, not the cards. FAIL on any invented or contradicted fact; quote the first one.` },
+      { type: "llm-rubric", metric: "for-the-ear", value: `PASS if this briefing reads naturally aloud: plain spoken sentences, no lists or symbols, no long version strings, no hype words, and each segment says why the story matters to the listener. FAIL if it reads like a written report or marketing copy.` },
+    ],
+  }];
+  t.forEach((x) => x.assert.forEach((a) => { if (a.type === "javascript" && !a.value.startsWith("\n")) a.value = "\n" + a.value; }));
+  writeFileSync(root + "evals/audio-tests.json", JSON.stringify(t, null, 2));
+}

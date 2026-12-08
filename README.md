@@ -48,6 +48,12 @@ PROFILE=<id> scripts/publish.sh     # publish changed files to your page
 scripts/install-daily.sh            # optional: run every profile with "daily": true at 7am
 ```
 
+**Audio briefing (optional):** add `"audio": { "voice": "Samantha", "rate": 185 }` to your `profile.json` and each
+refresh also writes a 3-5 minute spoken briefing of the day's top stories. The page gets a Listen button (your
+device's voice reads the script), and on macOS an .m4a is saved to iCloud Drive › AI News for My Job, which plays with
+the screen locked. Better voices: System Settings › Accessibility › Spoken Content › System voice › Manage Voices
+(for example "Ava (Premium)"), then set `"voice"` to its name.
+
 After a week or so of voting on the page, `/ai-news-tune` compares your votes with the scores, suggests profile
 and source changes, keeps only the ones that measurably help, and turns your votes into eval labels.
 
@@ -57,6 +63,7 @@ The prompts are tested with [promptfoo](https://promptfoo.dev) through the same 
 
 ```sh
 npm run eval            # scoring calibration, faithfulness, topics (12 labelled items) + grouping recall/precision
+npm run eval:audio      # audio script: every claim grounded in its cited items, length, written for listening
 PROFILE=mitch node evals/smoke.cjs /tmp/shots   # Playwright smoke test of the page (npx playwright install chromium first)
 ```
 

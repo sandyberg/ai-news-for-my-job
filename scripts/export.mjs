@@ -2,6 +2,7 @@
 //   out/<profile>/data/index.json        { days: [date...], updated }      (last 60 days)
 //   out/<profile>/data/days/<date>.json  { date, items, groups, digest }   (score 1+ items; source text stays local)
 //   out/<profile>/data/health.json       latest source health
+//   (out/<profile>/data/audio/<date>.json is written by scripts/audio.mjs; index.json lists them)
 //   out/<profile>/data/profile.json      page-safe profile settings (title, topics, ask text); never profile.md
 // Also marks items as seen so the next collect skips them.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from "node:fs";
@@ -30,10 +31,13 @@ for (const f of jsonFiles(DATA + "enriched")) {
   writeFileSync(OUT + `days/${f}`, JSON.stringify({ date, items, groups, digest }));
   days.push(date);
 }
-writeFileSync(OUT + "index.json", JSON.stringify({ days: days.reverse(), updated: new Date().toISOString() }));
+// Audio briefing scripts (scripts/audio.mjs): the page offers the latest of the last 7.
+const audio = jsonFiles(OUT + "audio").map((f) => f.replace(".json", "")).slice(-7).reverse();
+writeFileSync(OUT + "index.json", JSON.stringify({ days: days.reverse(), audio, updated: new Date().toISOString() }));
 const h = jsonFiles(DATA + "health").pop();
 if (h) writeFileSync(OUT + "health.json", JSON.stringify({ ...read(DATA + `health/${h}`), runAt: new Date().toISOString() }));
 const { title, topics, ask, filterPlaceholder } = CONFIG;
-writeFileSync(OUT + "profile.json", JSON.stringify({ title, topics: topics.map(({ id, label }) => ({ id, label })), ask, filterPlaceholder }));
+const audioOpt = CONFIG.audio ? { icloud: CONFIG.audio.icloud !== false && process.platform === "darwin" } : undefined;
+writeFileSync(OUT + "profile.json", JSON.stringify({ title, topics: topics.map(({ id, label }) => ({ id, label })), ask, filterPlaceholder, audio: audioOpt }));
 writeFileSync(seenPath, JSON.stringify([...seen]));
 console.log(`exported ${days.length} day(s): ${days.join(", ")}; health ${h || "none"}`);

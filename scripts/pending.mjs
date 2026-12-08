@@ -11,6 +11,7 @@ if (process.argv[2] === "--mark") {
   for (const p of process.argv.slice(3)) published[p] = sha(p);
   writeFileSync(man, JSON.stringify(published, null, 1));
 } else {
-  const files = ["index.json", "health.json", "profile.json", ...readdirSync(data + "days").map((f) => "days/" + f), ...readdirSync(data + "articles").map((f) => "articles/" + f)];
+  const files = ["index.json", "health.json", "profile.json", ...readdirSync(data + "days").map((f) => "days/" + f), ...readdirSync(data + "articles").map((f) => "articles/" + f),
+    ...(existsSync(data + "audio") ? readdirSync(data + "audio").map((f) => "audio/" + f) : [])];
   console.log(files.filter((p) => published[p] !== sha(p)).join("\n"));
 }

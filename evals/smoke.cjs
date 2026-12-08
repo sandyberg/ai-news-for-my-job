@@ -20,6 +20,12 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     await p.waitForSelector(".item"); await p.waitForTimeout(400);
     console.log(name, "cards:", await p.locator(".item").count(), "| groups:", await p.locator(".item .mem").count(), "| header:", await p.locator("#mCount").innerText());
     await p.screenshot({ path: `${shots}/${name}-top.png` });
+    if (fs.existsSync(base + "/out/" + prof + "/data/audio")) {
+      const br = p.locator("#brief"); await br.waitFor({ state: "visible", timeout: 5000 });
+      await p.click("#bPlay"); const lbl = await p.textContent("#bPlay"); await p.click("#bStop");
+      console.log(name, "briefing:", await p.textContent("#bMeta"), "| play ->", lbl.trim(), "| stop ->", (await p.textContent("#bPlay")).trim());
+      await p.click("#brief summary"); await br.screenshot({ path: `${shots}/${name}-brief.png` }); await p.click("#brief summary");
+    }
     const g = p.locator(".item:has(.mem)").first(); await g.scrollIntoViewIfNeeded(); await g.screenshot({ path: `${shots}/${name}-group.png` });
     // open reader on a group member
     await g.locator(".mem .ttl").first().click(); await p.waitForSelector("#rArt .rh, #rArt p"); await p.waitForTimeout(300);

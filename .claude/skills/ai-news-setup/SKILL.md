@@ -78,7 +78,8 @@ Tell them the agreement you reached (e.g. "8 of 10 top items you'd read; 0 of 5 
 2. Declare capabilities on it: `{"db": {}, "user": {}, "sample": {}}` (read/votes per viewer, and the ask box).
 3. Write `artifact: {slug, url}` into `profiles/<id>/profile.json`, then `node scripts/export.mjs` (with PROFILE set).
 4. `PROFILE=<id> scripts/publish.sh`. It publishes only changed files, in batches small enough to read in full before publishing.
-5. If they want daily updates on this Mac, set `"daily": true`. The 7am job (`scripts/daily.sh`) refreshes every daily profile on this machine's Claude login, so say what that costs: a few Claude calls per profile per day. If the 7am job is not installed yet (`launchctl list | grep ai-news-for-my-job`), run `scripts/install-daily.sh`.
+5. Ask if they want a daily audio briefing (3-5 min, for walks or commutes). If yes, add `"audio": { "voice": "Samantha", "rate": 185 }` to `profile.json` and run `node scripts/audio.mjs` then `node scripts/export.mjs` before publishing.
+6. If they want daily updates on this Mac, set `"daily": true`. The 7am job (`scripts/daily.sh`) refreshes every daily profile on this machine's Claude login, so say what that costs: a few Claude calls per profile per day. If the 7am job is not installed yet (`launchctl list | grep ai-news-for-my-job`), run `scripts/install-daily.sh`.
 
 ## 8. Hand-off
 

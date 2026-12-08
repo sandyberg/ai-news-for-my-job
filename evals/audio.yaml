@@ -1,0 +1,16 @@
+# AI News for My Job evals: the "audio" prompt. Run: npm run eval
+# Uses the pipeline's own prompt and Claude call (scripts/llm.mjs) on your Claude Code login: no API key.
+description: AI News for My Job - audio
+prompts:
+  - id: passthrough
+    raw: "{{items}}"
+providers:
+  - id: file://provider.mjs
+    label: audio
+    config: { task: audio }
+defaultTest:
+  options:
+    provider:
+      id: file://provider.mjs
+      config: { task: raw }
+tests: file://audio-tests.json

@@ -88,6 +88,11 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;
 .hl{list-style:none;margin:0;padding:0;font-size:14px;display:grid;gap:6px}
 .hl li{display:flex;justify-content:space-between;gap:10px}.bad{color:var(--sig);font-weight:700}
 .empty{color:var(--mute);padding:24px;text-align:center}
+.brief{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--sig);border-radius:12px;padding:14px 18px;margin-bottom:14px}
+.brief .bh{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.brief h2{font-size:18px;flex:1 1 200px}
+.brief .go{margin-top:0}.brief details{margin-top:10px}.brief summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px;display:flex;align-items:center}
+.brief ol{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}.brief li.now{background:var(--sigSoft);border-radius:6px}
+.brief .chip{margin-left:4px;padding:2px 8px;vertical-align:1px}
 .small{font-size:13px;color:var(--mute)}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.side{position:static}}
@@ -110,6 +115,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
       <label class="tg" id="showReadWrap" hidden><input type="checkbox" id="showRead"> Show what I've read</label>
       <button class="tab" id="markAll" type="button" hidden>Mark all shown as read</button>
     </div>
+    <section class="brief" id="brief" hidden aria-labelledby="bTitle">
+      <div class="bh"><h2 id="bTitle">Today's briefing</h2><span class="small" id="bMeta"></span>
+        <button class="go" id="bPlay" type="button">▶ Listen</button><button class="tab" id="bStop" type="button" hidden>Stop</button></div>
+      <p class="small" id="bNote"></p>
+      <details><summary>Read the script</summary><ol id="bText"></ol></details>
+    </section>
     <div class="feed" id="feed"><div class="empty">Loading items…</div></div>
   </main>
   <aside class="side">
@@ -212,6 +223,39 @@ function renderCounts(){
 function renderAll(){
   renderCounts();renderTabs();renderFeed();renderMix();
 }
+// Audio briefing: a spoken script (data/audio/<date>.json) read aloud with the device's own voice, one part at a time.
+let brief=null,speaking=false,part=0;
+function renderBrief(){
+  if(!brief||!("speechSynthesis" in window))return;
+  const parts=[brief.intro,...brief.segments.map(s=>s.text),brief.outro];
+  $("brief").hidden=false;$("bTitle").textContent=brief.date===new Date().toLocaleDateString("en-CA")?"Today's briefing":`Briefing for ${fmt(brief.date+"T12:00:00")}`;
+  $("bMeta").textContent=`${brief.segments.length} stories · about ${brief.minutes} min`;
+  const byId=Object.fromEntries(items.map(i=>[i.id,i]));
+  $("bText").innerHTML=parts.map((t,k)=>{const seg=brief.segments[k-1];
+    return `<li data-part="${k}">${esc(t)}${seg?seg.item_ids.filter(x=>byId[x]).slice(0,1).map(x=>`<button class="chip" data-open="${esc(x)}" title="${esc(byId[x].title)}">open</button>`).join(""):""}</li>`}).join("");
+  $("bNote").textContent=BRIEF_NOTE;
+}
+function bestVoice(){
+  const v=speechSynthesis.getVoices().filter(x=>/^en[-_]/i.test(x.lang));
+  return v.find(x=>/premium|enhanced|natural/i.test(x.name))||v.find(x=>/samantha|ava|zoe|allison/i.test(x.name))||v.find(x=>x.default)||v[0]||null;
+}
+function speakFrom(k){
+  const parts=[brief.intro,...brief.segments.map(s=>s.text),brief.outro];
+  document.querySelectorAll("#bText li").forEach(li=>li.classList.toggle("now",+li.dataset.part===k));
+  if(k>=parts.length){stopBrief();return}
+  part=k;const u=new SpeechSynthesisUtterance(parts[k]);const v=bestVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";
+  u.onend=()=>{if(speaking&&!speechSynthesis.paused)speakFrom(k+1)};u.onerror=()=>{};
+  speechSynthesis.speak(u);
+}
+function stopBrief(){speaking=false;speechSynthesis.cancel();$("bPlay").textContent="▶ Listen";$("bStop").hidden=true;document.querySelectorAll("#bText li.now").forEach(li=>li.classList.remove("now"))}
+$("bPlay").addEventListener("click",()=>{
+  if(!speaking){speaking=true;speechSynthesis.cancel();speakFrom(0);$("bPlay").textContent="❚❚ Pause";$("bStop").hidden=false;return}
+  if(speechSynthesis.paused){speechSynthesis.resume();$("bPlay").textContent="❚❚ Pause"}else{speechSynthesis.pause();$("bPlay").textContent="▶ Resume"}
+});
+$("bStop").addEventListener("click",stopBrief);
+window.addEventListener("pagehide",()=>{if(speaking)speechSynthesis.cancel()});
+let BRIEF_NOTE="Read aloud by this device's voice. Keep the page open while it plays.";
+
 // Reader: article text extracted by the pipeline, shipped as data/articles/<date>.json, rendered as plain text.
 const artCache={};
 const loadArticle=id=>artCache[id]||(artCache[id]=getJson(`data/articles/${encodeURIComponent(id)}.json`));
@@ -327,10 +371,12 @@ const getJson=p=>fetch(p,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch((
     if(pf.ask?.context)ASK_CONTEXT=String(pf.ask.context);
     if(pf.ask?.placeholder)$("askQ").placeholder=String(pf.ask.placeholder);
     if(pf.filterPlaceholder)$("q").placeholder=String(pf.filterPlaceholder);
+    if(pf.audio?.icloud)BRIEF_NOTE="Read aloud by this device's voice; keep the page open while it plays. To listen with the screen locked, play the same briefing from iCloud Drive › AI News for My Job in the Files app.";
   }
   const days=(await Promise.all((ix?.days||[]).map(d=>getJson(`data/days/${encodeURIComponent(d)}.json`)))).filter(Boolean);
   items=days.flatMap(d=>d.items||[]).filter(i=>i&&i.id&&i.title);groups=days.flatMap(d=>d.groups||[]);
   renderAll();
+  const ad=(ix?.audio||[])[0];if(ad){brief=await getJson(`data/audio/${encodeURIComponent(ad)}.json`);if(brief?.segments?.length)renderBrief()}
   if(hl){renderHealth(hl);$("mUpdated").innerHTML=`Updated <b>${esc(fmt(hl.runAt||hl.date))}</b>`}else $("mUpdated").textContent="No run yet";
 })();
 (async()=>{

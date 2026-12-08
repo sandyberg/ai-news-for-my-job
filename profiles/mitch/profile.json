@@ -16,5 +16,6 @@
   },
   "filterPlaceholder": "Filter items: judge, playwright, benchmark…",
   "artifact": { "slug": "e993b2e8-f701-445c-b42c-c892d8194d7c", "url": "https://claude.ai/artifact/Vqu7XDvEt6jUr9vt73L1Zd" },
-  "daily": true
+  "daily": true,
+  "audio": { "voice": "Samantha", "rate": 185 }
 }

@@ -20,7 +20,7 @@ for P in $PROFILES; do
   echo "--- profile $P"
   if ! npm run --silent refresh; then
     echo "refresh failed; retrying enrich once"
-    npm run --silent enrich && npm run --silent group && npm run --silent articles && npm run --silent export || { summary+=("$P: refresh failed"); continue; }
+    npm run --silent enrich && npm run --silent group && npm run --silent articles && npm run --silent audio && npm run --silent export || { summary+=("$P: refresh failed"); continue; }
   fi
   scripts/publish.sh > data/logs/publish-$P.out 2>&1
   cat data/logs/publish-$P.out
