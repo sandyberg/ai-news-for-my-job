@@ -59,7 +59,7 @@ push)
   overlay data "$DATA_REPO/data" '*.m4a' '*.wav' '*.aiff' logs tune && rm -rf "$DATA_REPO/out" && overlay out "$DATA_REPO/out" \
     || { echo "FAILED copying state to $DATA_REPO"; exit 1; }
   cd "$DATA_REPO" && git add -A && { git diff --cached --quiet && echo "state unchanged"; } || {
-    git -c user.name="AI News cloud task" -c user.email="noreply@anthropic.com" commit -qm "Daily run $(TZ=America/Los_Angeles date +%F)" && git push -q && echo "PUSHED state"; }
+    git -c user.name="AI News cloud task" -c user.email="noreply@anthropic.com" commit -qm "Daily run $(TZ=America/Los_Angeles date +%F)" && git push -q origin HEAD:main && echo "PUSHED state"; }
   ;;
 *) echo "usage: scripts/cloud-run.sh refresh | save|unsave <profile> <file>... | push"; exit 2 ;;
 esac
