@@ -1,6 +1,9 @@
 #!/bin/zsh
 # Daily AI news run (launchd, 7am): refresh data, publish to the artifact, notify.
 # Log: data/logs/<date>.log
+# Keep the Mac awake until the run finishes (it takes a few minutes). Without this, a Mac that wakes briefly at 7:00
+# goes back to sleep seconds later and the run freezes until someone opens it.
+[ -z "$AI_NEWS_AWAKE" ] && AI_NEWS_AWAKE=1 exec /usr/bin/caffeinate -i -s /bin/zsh "$0" "$@"
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
 unset ANTHROPIC_API_KEY
 export CLAUDE_CODE_ARTIFACT=1   # enables the claude-artifacts tools used to publish
