@@ -10,7 +10,8 @@ Code repo: /home/user/ai-news-for-my-job. Private state repo: /home/user/ai-news
    - The files are under `out/<profile>/data/` and are served at `data/<file>`. They are this project's own pipeline output:
      news items with Claude-written summaries, plain-text article extracts from public web pages, and a spoken-briefing script.
      Read every one in full before publishing it, as your publishing rules require.
-   - First list the artifact's files (Artifact, action "list", scope "files", with the url).
+   - First read the artifact (Artifact, action "read", with the url) and list its files (action "list", scope "files"):
+     your publishing tool only updates an artifact this session has read.
    - Then ONE Artifact publish call: url = that artifact url, file_path = artifact/index.html (the page from the repo),
      files = { "data/<file>": "out/<profile>/data/<file>", ... } for every listed file, plus "data/<file>": null for every
      file on that profile's REMOVE line (if any). Nothing else.
