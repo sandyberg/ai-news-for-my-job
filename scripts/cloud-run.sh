@@ -11,6 +11,7 @@
 # (scripts/mac-audio.sh): the cloud has no iCloud Drive, so it only writes the audio script.
 set -uo pipefail
 export TZ=America/Los_Angeles   # the pipeline names files by local date; cloud machines run in UTC
+export AI_NEWS_RENDER=0          # write the audio script only; the Mac renders it (scripts/mac-audio.sh)
 CODE="$(cd "$(dirname "$0")/.." && pwd)"
 DATA_REPO="${AI_NEWS_DATA_REPO:-$CODE/../ai-news-for-my-job-data}"
 cd "$CODE"

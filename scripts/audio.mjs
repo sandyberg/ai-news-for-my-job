@@ -64,6 +64,8 @@ mkdirSync(DATA + "audio", { recursive: true });
 
 // Render with macOS speech. Skipped elsewhere: the page can still speak the script.
 const text = [script.intro, ...script.segments.map((s) => s.text), script.outro].join("\n\n");
+// The cloud task only writes the script; the Mac renders it (scripts/mac-audio.sh).
+if (process.env.AI_NEWS_RENDER === "0") { console.log("audio: script only (rendering happens on the Mac)"); process.exit(0); }
 writeFileSync(DATA + `audio/${date}.txt`, text);
 const m4a = DATA + `audio/${date}.m4a`;
 const ROOT = new URL("..", import.meta.url).pathname;
@@ -76,7 +78,8 @@ try {
     execFileSync(kokoro, [ROOT + "scripts/tts_kokoro.py", DATA + `audio/${date}.txt`, wav, voice, String(CONFIG.audio.speed || 1.0)], { stdio: ["ignore", "ignore", "pipe"] });
     used = `Kokoro ${voice}`;
   } else {
-    if (CONFIG.audio.engine !== "say") console.log("audio: Kokoro not set up (scripts/setup-voice.sh), using macOS say");
+    // A profile that chose a Kokoro voice never silently falls back to the robotic macOS voice.
+    if (CONFIG.audio.kokoroVoice && CONFIG.audio.engine !== "say") { console.log("audio: Kokoro voice not set up here (scripts/setup-voice.sh); no audio file made"); process.exit(0); }
     const voices = execFileSync("say", ["-v", "?"], { encoding: "utf8" });
     const want = CONFIG.audio.voice || process.env.AI_NEWS_VOICE || "Samantha";
     const voice = voices.split("\n").some((l) => l.startsWith(want + " ")) ? want : "Samantha";
