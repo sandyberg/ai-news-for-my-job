@@ -20,6 +20,16 @@ const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.spl
     await p.waitForSelector(".item"); await p.waitForTimeout(400);
     console.log(name, "cards:", await p.locator(".item").count(), "| groups:", await p.locator(".item .mem").count(), "| header:", await p.locator("#mCount").innerText());
     await p.screenshot({ path: `${shots}/${name}-top.png` });
+    const dayBtns = p.locator("#days .tab");
+    if (await dayBtns.count() > 1) {
+      const first = await p.locator(".item").count(), lbls = await dayBtns.allInnerTexts();
+      await dayBtns.nth(1).click(); await p.waitForTimeout(400);
+      const second = await p.locator(".item").count(), pressed = await p.locator('#days .tab[aria-pressed="true"]').innerText();
+      console.log(name, "days:", lbls.join(" | "), "| cards", first, "->", second, "after", pressed);
+      await p.screenshot({ path: `${shots}/${name}-day2.png` });
+      // Later checks need a group card: stay on whichever day has one.
+      for (let k = 0; k < await dayBtns.count(); k++) { await dayBtns.nth(k).click(); await p.waitForTimeout(300); if (await p.locator(".item .mem").count()) break; }
+    }
     if (fs.existsSync(base + "/out/" + prof + "/data/audio")) {
       const br = p.locator("#brief"); await br.waitFor({ state: "visible", timeout: 5000 });
       console.log(name, "briefing:", await p.textContent("#bMeta"), "|", (await p.textContent("#bNote")).slice(0, 60));

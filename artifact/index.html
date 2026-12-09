@@ -40,6 +40,7 @@ a{color:inherit}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .tab{font:500 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .tab[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.days{gap:6px;padding-bottom:12px;border-bottom:1px solid var(--line)}.days .tab{min-height:40px;font-size:14px}.days .tab[aria-pressed=true]{background:var(--sig);border-color:var(--sig);color:#fff}
 input[type=search],textarea{font:16px "Red Hat Text",sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:100%}
 .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.tools input{flex:1 1 220px}
 label.tg{display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px;cursor:pointer;white-space:nowrap}
@@ -108,6 +109,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 
 <section class="band"><div class="wrap grid">
   <main>
+    <div class="bar days" id="days" role="toolbar" aria-label="Day" hidden></div>
     <div class="bar" id="tabs" role="toolbar" aria-label="Topic"></div>
     <div class="tools">
       <input type="search" id="q" placeholder="Filter items: judge, playwright, benchmark…" aria-label="Filter items">
@@ -156,6 +158,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safeUrl=u=>/^https:\/\//.test(String(u))?String(u):"#";
 const fmt=d=>{const t=Date.parse(d);return Number.isFinite(t)?new Date(t).toLocaleDateString(undefined,{month:"short",day:"numeric"}):""};
 let items=[],groups=[],votes={},topic="all",db=null,uid=null;
+// One day at a time (the newest by default); the pipeline keeps the last 7 days.
+let DAYS=[],AUDIO=new Set(),day=null;const dayCache={};
 
 // Cards: one per group (related items: same tool's releases, same story) or per ungrouped item.
 function cards(){
@@ -238,6 +242,25 @@ function renderBrief(){
 }
 let BRIEF_NOTE="";
 
+const isoLocal=d=>d.toLocaleDateString("en-CA");
+function dayLabel(d){
+  const t=new Date(),y=new Date(t-864e5);
+  if(d===isoLocal(t))return "Today";if(d===isoLocal(y))return "Yesterday";
+  return new Date(d+"T12:00:00").toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
+}
+function renderDays(){
+  $("days").hidden=DAYS.length<2;
+  $("days").innerHTML=DAYS.map(d=>`<button class="tab" data-day="${esc(d)}" aria-pressed="${d===day}">${esc(dayLabel(d))}</button>`).join("");
+}
+async function showDay(d){
+  day=d;renderDays();closeReader();
+  const j=dayCache[d]||(dayCache[d]=await getJson(`data/days/${encodeURIComponent(d)}.json`));
+  items=(j?.items||[]).filter(i=>i&&i.id&&i.title);groups=j?.groups||[];
+  renderAll();
+  brief=null;$("brief").hidden=true;
+  if(AUDIO.has(d)){const b=await getJson(`data/audio/${encodeURIComponent(d)}.json`);if(day===d&&b?.segments?.length){brief=b;renderBrief()}}
+}
+
 // Reader: article text extracted by the pipeline, shipped as data/articles/<date>.json, rendered as plain text.
 const artCache={};
 const loadArticle=id=>artCache[id]||(artCache[id]=getJson(`data/articles/${encodeURIComponent(id)}.json`));
@@ -275,6 +298,7 @@ document.addEventListener("click",e=>{
   // Whole card (or group row) opens the reader, except its controls, links, and when selecting text.
   const card=e.target.closest("[data-card]");
   if(card&&!e.target.closest("a,button,label,input,.vote")&&!String(getSelection()).trim()){openReader(card.dataset.card);return}
+  const dy=e.target.closest(".tab[data-day]");if(dy){if(dy.dataset.day!==day)showDay(dy.dataset.day);return}
   const t=e.target.closest(".tab[data-t]");if(t){topic=t.dataset.t;renderTabs();renderFeed();return}
   const v=e.target.closest(".vote button");if(v){const ids=v.dataset.ids.split(","),c=votes[ids[0]]?.vote;save(ids,{vote:c===+v.dataset.v?0:+v.dataset.v});return}
   if(e.target.id==="markAll")markAll();
@@ -355,10 +379,8 @@ const getJson=p=>fetch(p,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch((
     if(pf.filterPlaceholder)$("q").placeholder=String(pf.filterPlaceholder);
     if(pf.audio?.icloud)BRIEF_NOTE="Listen in the Files app: iCloud Drive › AI News for My Job. It plays with the screen locked.";
   }
-  const days=(await Promise.all((ix?.days||[]).map(d=>getJson(`data/days/${encodeURIComponent(d)}.json`)))).filter(Boolean);
-  items=days.flatMap(d=>d.items||[]).filter(i=>i&&i.id&&i.title);groups=days.flatMap(d=>d.groups||[]);
-  renderAll();
-  const ad=(ix?.audio||[])[0];if(ad){brief=await getJson(`data/audio/${encodeURIComponent(ad)}.json`);if(brief?.segments?.length)renderBrief()}
+  DAYS=(ix?.days||[]).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d));AUDIO=new Set(ix?.audio||[]);
+  if(DAYS.length)await showDay(DAYS[0]);else renderAll();
   if(hl){renderHealth(hl);$("mUpdated").innerHTML=`Updated <b>${esc(fmt(hl.runAt||hl.date))}</b>`}else $("mUpdated").textContent="No run yet";
 })();
 (async()=>{

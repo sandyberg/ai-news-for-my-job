@@ -4,7 +4,7 @@
 // 3. Kokoro (local open-weight voice model, scripts/setup-voice.sh) or, if not set up, macOS `say` renders it to
 //    data/<id>/audio/<date>.m4a and copies it to iCloud Drive/AI News for My Job/
 //    for listening with the screen locked. The audio file is never published (it can't be read before publishing).
-// Usage: node scripts/audio.mjs [date]
+// Usage: node scripts/audio.mjs [date] [--render-only]
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync, copyFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -13,8 +13,17 @@ import { DATA, OUT, CONFIG, PROFILE } from "./paths.mjs";
 import { runPrompt } from "./llm.mjs";
 
 if (!CONFIG.audio) { console.log("audio: off for this profile"); process.exit(0); }
-const date = process.argv[2] || new Date().toLocaleDateString("en-CA");
+// --render-only: skip the script step and only turn an existing out/<id>/data/audio/<date>.json into audio.
+// Used on the Mac when the cloud task wrote the script (scripts/mac-audio.sh). No Claude calls.
+const renderOnly = process.argv.includes("--render-only");
+const date = process.argv.slice(2).find((a) => !a.startsWith("--")) || new Date().toLocaleDateString("en-CA");
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
+const outPath = OUT + `audio/${date}.json`;
+let script;
+if (renderOnly) {
+  if (!existsSync(outPath)) { console.log(`audio: no script for ${date} yet`); process.exit(0); }
+  script = read(outPath);
+} else {
 const itemsPath = DATA + `enriched/${date}.json`;
 if (!existsSync(itemsPath)) { console.log(`audio: no items for ${date}`); process.exit(0); }
 const items = read(itemsPath).filter((i) => i.score >= 1);
@@ -35,10 +44,9 @@ if (!top.length) { console.log("audio: no signal items today, no briefing"); pro
 const spokenDate = new Date(date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
 const input = JSON.stringify({ date: spokenDate, cards: top });
 const key = createHash("sha1").update(input + readFileSync(new URL("../prompts/audio.md", import.meta.url))).digest("hex");
-const keyPath = DATA + `audio/${date}.key`, outPath = OUT + `audio/${date}.json`;
+const keyPath = DATA + `audio/${date}.key`;
 mkdirSync(DATA + "audio", { recursive: true }); mkdirSync(OUT + "audio", { recursive: true });
 
-let script;
 if (existsSync(keyPath) && readFileSync(keyPath, "utf8") === key && existsSync(outPath)) {
   script = read(outPath); console.log("audio: script unchanged, reusing");
 } else {
@@ -51,6 +59,8 @@ if (existsSync(keyPath) && readFileSync(keyPath, "utf8") === key && existsSync(o
   writeFileSync(keyPath, key);
   console.log(`audio: script ${segments.length} segments, ${words} words (~${script.minutes} min)`);
 }
+}
+mkdirSync(DATA + "audio", { recursive: true });
 
 // Render with macOS speech. Skipped elsewhere: the page can still speak the script.
 const text = [script.intro, ...script.segments.map((s) => s.text), script.outro].join("\n\n");
