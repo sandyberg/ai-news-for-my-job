@@ -15,6 +15,9 @@ export AI_NEWS_RENDER=0          # write the audio script only; the Mac renders 
 CODE="$(cd "$(dirname "$0")/.." && pwd)"
 DATA_REPO="${AI_NEWS_DATA_REPO:-$CODE/../ai-news-for-my-job-data}"
 cd "$CODE"
+# Copy a directory's contents over another (tar: the cloud image has no rsync). Extra args are tar --exclude patterns.
+overlay() { local from="$1" to="$2"; shift 2; mkdir -p "$to"; local ex=(); for e in "$@"; do ex+=(--exclude "$e"); done
+  tar -C "$from" ${ex[@]+"${ex[@]}"} -cf - . | tar -C "$to" -xf -; }
 daily_profiles() { node -e 'const fs=require("fs");for(const d of fs.readdirSync("profiles")){try{if(require("./profiles/"+d+"/profile.json").daily)console.log(d)}catch{}}'; }
 
 case "${1:-}" in
@@ -22,7 +25,8 @@ refresh)
   [ -d "$DATA_REPO/.git" ] || { echo "FAILED no data repo at $DATA_REPO"; exit 1; }
   npm ci --omit=dev --silent --no-audit --no-fund || { echo "FAILED npm ci"; exit 1; }
   mkdir -p data out
-  rsync -a "$DATA_REPO/data/" data/ 2>/dev/null; rsync -a "$DATA_REPO/out/" out/ 2>/dev/null
+  { [ ! -d "$DATA_REPO/data" ] || overlay "$DATA_REPO/data" data; } && { [ ! -d "$DATA_REPO/out" ] || overlay "$DATA_REPO/out" out; } \
+    || { echo "FAILED loading state from $DATA_REPO"; exit 1; }
   for f in "$DATA_REPO"/profiles/*/profile.md; do [ -f "$f" ] && cp "$f" "profiles/$(basename "$(dirname "$f")")/"; done
   for P in $(daily_profiles); do
     export PROFILE=$P
@@ -52,8 +56,8 @@ unsave)
   PROFILE=$P node scripts/pending.mjs --unmark "$@" && echo "forgot $# removed file(s) for $P"
   ;;
 push)
-  rsync -a --exclude '*.m4a' --exclude '*.wav' --exclude '*.aiff' --exclude 'logs/' --exclude 'tune/' data/ "$DATA_REPO/data/"
-  rsync -a out/ "$DATA_REPO/out/"
+  overlay data "$DATA_REPO/data" '*.m4a' '*.wav' '*.aiff' logs tune && rm -rf "$DATA_REPO/out" && overlay out "$DATA_REPO/out" \
+    || { echo "FAILED copying state to $DATA_REPO"; exit 1; }
   cd "$DATA_REPO" && git add -A && { git diff --cached --quiet && echo "state unchanged"; } || {
     git -c user.name="AI News cloud task" -c user.email="noreply@anthropic.com" commit -qm "Daily run $(TZ=America/Los_Angeles date +%F)" && git push -q && echo "PUSHED state"; }
   ;;
